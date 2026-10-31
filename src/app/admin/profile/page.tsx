@@ -4,11 +4,14 @@ import React, { useState } from "react";
 import { AdminLayout } from "@/components/admin/AdminLayout";
 import { getStoredProfile, saveStoredProfile } from "@/lib/contentStore";
 import { DoctorProfile } from "@/types/content";
+import { GoogleLocationPicker } from "@/components/admin/GoogleLocationPicker";
 
 export default function AdminProfilePage() {
   const [profile, setProfile] = useState<DoctorProfile>(() => getStoredProfile());
   const [successMsg, setSuccessMsg] = useState("");
   const [errorMsg, setErrorMsg] = useState("");
+  const [location, setLocation] = useState(() => getStoredProfile().contactLocation);
+  const [locationError, setLocationError] = useState("");
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -17,8 +20,24 @@ export default function AdminProfilePage() {
       return;
     }
     setErrorMsg("");
-    saveStoredProfile(profile);
-    setSuccessMsg("Verified profile successfully updated! Changes propagated to public site.");
+    if (!location.city.trim() || !location.country.trim()) {
+      setLocationError("City and country are required for a location.");
+      return;
+    }
+    if ((location.latitude == null) !== (location.longitude == null) || (location.latitude != null && (location.latitude < -90 || location.latitude > 90 || location.longitude! < -180 || location.longitude! > 180))) {
+      setLocationError("Select a valid map position before saving.");
+      return;
+    }
+    if (location.isPublic && location.locationType === "residential") {
+      setLocationError("Confirm explicit approval before publishing a residential address.");
+      return;
+    }
+    setLocationError("");
+    const saved = { ...location, updatedAt: new Date().toISOString() };
+    saveStoredProfile({ ...profile, contactLocation: saved });
+    const persisted = getStoredProfile().contactLocation;
+    if (JSON.stringify(persisted) !== JSON.stringify(saved)) { setLocationError("The location could not be verified after saving."); return; }
+    setSuccessMsg("Location and profile successfully saved. Changes propagated to public site.");
     setTimeout(() => setSuccessMsg(""), 4000);
   };
 
@@ -176,6 +195,37 @@ export default function AdminProfilePage() {
                 className="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-teal-500 focus:outline-hidden"
               />
             </div>
+          </div>
+
+          <div className="border-t border-slate-100 pt-5 space-y-4">
+            <div>
+              <h4 className="text-md font-bold text-slate-900">Contact Location</h4>
+              <p className="text-xs text-slate-500 mt-1">Manage the location used by the public map. Visibility is disabled for the initial residential address.</p>
+            </div>
+            {locationError && <p className="p-3 bg-rose-50 border border-rose-200 text-rose-900 rounded-xl text-xs">{locationError}</p>}
+            <GoogleLocationPicker value={location} onChange={setLocation} />
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {([['addressLine', 'Address Line'], ['locality', 'Locality / Area'], ['city', 'City'], ['state', 'State'], ['postalCode', 'Postal Code'], ['country', 'Country']] as const).map(([field, label]) => (
+                <div key={field}>
+                  <label className="block text-xs font-semibold text-slate-700 mb-1">{label}</label>
+                  <input value={location[field]} onChange={(e) => setLocation({ ...location, [field]: e.target.value })} className="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-teal-500 focus:outline-hidden" />
+                </div>
+              ))}
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label className="block text-xs font-semibold text-slate-700 mb-1">Location Type</label>
+                <select value={location.locationType} onChange={(e) => setLocation({ ...location, locationType: e.target.value as "residential" | "professional" })} className="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm">
+                  <option value="residential">Residential</option>
+                  <option value="professional">Professional Practice</option>
+                </select>
+              </div>
+              <label className="flex items-center gap-3 text-sm text-slate-700 pt-6">
+                <input type="checkbox" checked={location.isPublic} onChange={(e) => setLocation({ ...location, isPublic: e.target.checked })} className="h-4 w-4 accent-teal-700" />
+                Make location public
+              </label>
+            </div>
+            {location.locationType === "residential" && <p className="text-xs text-amber-800 bg-amber-50 border border-amber-200 rounded-xl p-3">This location is currently marked as residential. Confirm that the doctor has explicitly approved publishing this address before making it visible on the public website.</p>}
           </div>
 
           <div className="pt-4 border-t border-slate-100 flex items-center justify-end gap-3">

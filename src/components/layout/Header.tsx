@@ -96,7 +96,7 @@ export function Header() {
             {verifiedDoctorFacts.name}
           </span>
           <span className="text-[11px] sm:text-xs font-medium text-teal-700 tracking-wide uppercase">
-            {verifiedDoctorFacts.profession} • {verifiedDoctorFacts.location}
+            {verifiedDoctorFacts.profession} / {verifiedDoctorFacts.location}
           </span>
         </Link>
 

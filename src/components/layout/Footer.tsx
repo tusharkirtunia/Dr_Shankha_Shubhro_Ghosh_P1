@@ -1,19 +1,18 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
-import { getStoredProfile } from "@/lib/contentStore";
+import { getPublicProfile } from "@/lib/contentStore";
 import { DoctorProfile } from "@/types/content";
 import { navItems } from "@/data/navigation";
 
 export function Footer() {
-  const [subscribed, setSubscribed] = useState(false);
-  const [profile, setProfile] = useState<DoctorProfile>(() => getStoredProfile());
+  const [profile, setProfile] = useState<DoctorProfile>(() => getPublicProfile());
 
   useEffect(() => {
     const handleUpdate = () => {
-      setProfile(getStoredProfile());
+      setProfile(getPublicProfile());
     };
     window.addEventListener("contentStoreUpdated", handleUpdate);
     return () => window.removeEventListener("contentStoreUpdated", handleUpdate);
@@ -22,18 +21,7 @@ export function Footer() {
   const name = profile?.name || "Dr. Shankha Shubhro Ghosh";
   const profession = profile?.profession || "Radiologist";
   const location = profile?.location || "Kolkata";
-  const shortBio = profile?.shortBio || "Providing patient-focused medical imaging interpretation and diagnostic radiology consultations.";
-  const contact = profile?.demoContact || {
-    phone: "+91 00000 00000 (Placeholder)",
-    email: "contact@example.com (Placeholder)",
-    address: "Diagnostic Center / Clinic Address, Kolkata",
-  };
-  const services = profile?.demoServices || [];
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubscribed(true);
-  };
+  const shortBio = profile?.shortBio || "Professional details are subject to confirmation.";
 
   return (
     <footer className="bg-[#091522] text-slate-300 border-t border-slate-800">
@@ -53,31 +41,9 @@ export function Footer() {
               </p>
             </div>
 
-            {subscribed ? (
-              <div className="bg-teal-900/50 border border-teal-500/30 text-teal-200 px-6 py-3 rounded-full text-sm font-medium">
-                Thank you for subscribing! (Demo state)
-              </div>
-            ) : (
-              <form
-                onSubmit={handleSubmit}
-                className="w-full lg:w-auto flex flex-col sm:flex-row gap-3 max-w-md"
-                aria-label="Newsletter Subscription Form (Demo)"
-              >
-                <input
-                  type="email"
-                  placeholder="Enter your email address"
-                  className="px-4 py-3 bg-[#091522] border border-slate-700 rounded-full text-sm text-white placeholder-slate-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 w-full sm:w-72"
-                  aria-label="Email address for demo newsletter"
-                  defaultValue="demo.subscriber@example.com"
-                />
-                <button
-                  type="submit"
-                  className="px-6 py-3 bg-teal-600 hover:bg-teal-500 text-white text-sm font-semibold rounded-full transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400 cursor-pointer whitespace-nowrap"
-                >
-                  Subscribe
-                </button>
-              </form>
-            )}
+            <p className="w-full lg:w-auto max-w-md rounded-xl border border-slate-700 bg-[#091522] px-4 py-3 text-sm text-slate-300">
+              Newsletter delivery is not currently available. No email address is collected or stored.
+            </p>
           </div>
         </Container>
       </div>
@@ -120,45 +86,26 @@ export function Footer() {
               </ul>
             </div>
 
-            {/* Diagnostic Focus (Demo) */}
             <div>
               <h4 className="text-sm font-semibold uppercase tracking-wider text-white mb-4">
-                Services (Demo)
+                Public information
               </h4>
-              <ul className="space-y-2 text-sm text-slate-400">
-                {services.map((service) => (
-                  <li key={service.id} className="hover:text-slate-200">
-                    {service.title}
-                  </li>
-                ))}
-                <li className="text-xs text-slate-500 italic mt-2">
-                  * Clinical services are illustrative placeholders for prototype preview.
-                </li>
-              </ul>
+              <p className="text-sm leading-relaxed text-slate-400">
+                Professional details and service information remain subject to confirmation.
+              </p>
             </div>
 
             {/* Contact Placeholder */}
             <div>
               <h4 className="text-sm font-semibold uppercase tracking-wider text-white mb-4">
-                Location & Inquiries
+                Public location & inquiries
               </h4>
               <ul className="space-y-3 text-sm text-slate-400">
                 <li className="flex items-start gap-2">
                   <span className="text-teal-400 font-semibold">City:</span>
-                  <span>{location}, West Bengal</span>
+                  <span>{location}</span>
                 </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-teal-400 font-semibold">Address:</span>
-                  <span>{contact.address}</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-teal-400 font-semibold">Phone:</span>
-                  <span>{contact.phone}</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-teal-400 font-semibold">Email:</span>
-                  <span>{contact.email}</span>
-                </li>
+                <li>Public practice address, phone, and email are not currently published.</li>
               </ul>
             </div>
           </div>
@@ -172,7 +119,7 @@ export function Footer() {
             © {new Date().getFullYear()} {name}. All rights reserved. Prototype preview.
           </p>
           <p className="text-slate-400">
-            Verified Practicing Radiologist in {location}.
+            Professional details are subject to confirmation.
           </p>
         </Container>
       </div>

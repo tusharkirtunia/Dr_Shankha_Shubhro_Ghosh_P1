@@ -4,6 +4,20 @@ export interface VerifiedDoctorFacts {
   location: string;
 }
 
+export interface ContactLocation {
+  addressLine: string;
+  locality: string;
+  city: string;
+  state: string;
+  postalCode: string;
+  country: string;
+  latitude?: number;
+  longitude?: number;
+  locationType: "residential" | "professional";
+  isPublic: boolean;
+  updatedAt?: string;
+}
+
 export interface MediaAsset {
   id: string;
   type: "image" | "document" | "icon";
@@ -130,6 +144,7 @@ export interface DoctorProfile extends VerifiedDoctorFacts {
   demoTimeline: DemoTimelineItem[];
   demoFAQs: DemoFAQ[];
   demoContact: DemoContact;
+  contactLocation: ContactLocation;
   research: ResearchItem[];
   perspectives: PerspectiveItem[];
   domainNews: DomainNewsItem[];

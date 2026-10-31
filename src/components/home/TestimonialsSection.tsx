@@ -3,24 +3,22 @@
 import React, { useState, useEffect } from "react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { getStoredProfile } from "@/lib/contentStore";
+import { getPublicProfile, isPublished } from "@/lib/contentStore";
 import { TestimonialItem } from "@/types/content";
 
 export function TestimonialsSection() {
-  const [testimonials, setTestimonials] = useState<TestimonialItem[]>(() => getStoredProfile().testimonials);
+  const [testimonials, setTestimonials] = useState<TestimonialItem[]>(() => getPublicProfile().testimonials);
 
   useEffect(() => {
     const handleUpdate = () => {
-      const updated = getStoredProfile();
+      const updated = getPublicProfile();
       setTestimonials(updated.testimonials);
     };
     window.addEventListener("contentStoreUpdated", handleUpdate);
     return () => window.removeEventListener("contentStoreUpdated", handleUpdate);
   }, []);
 
-  const publishedTestimonials = testimonials.filter(
-    (item) => item.status === "published" || item.status.toLowerCase().includes("pub")
-  );
+  const publishedTestimonials = testimonials.filter((item) => isPublished(item.status));
 
   return (
     <section
@@ -34,7 +32,7 @@ export function TestimonialsSection() {
           badge="Professional Trust & Human Evidence"
           title="Colleague & Referring"
           accentWord="Clinical Trust"
-          subtitle="Professional evaluations and clinical feedback regarding diagnostic accuracy and consultative communication (Demo Placeholder)."
+          subtitle="Approved professional testimonials will appear here when available."
           align="center"
           className="mb-12 sm:mb-16"
         />
@@ -64,7 +62,7 @@ export function TestimonialsSection() {
                     {item.attribution}
                   </p>
                   <p className="text-[11px] text-slate-400 mt-0.5">
-                    Professional Feedback • Prototype Demo
+                    Approved professional feedback
                   </p>
                 </div>
               </div>

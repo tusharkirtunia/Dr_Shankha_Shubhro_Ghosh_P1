@@ -4,26 +4,24 @@ import React, { useState, useEffect } from "react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Button } from "@/components/ui/Button";
-import { getStoredProfile } from "@/lib/contentStore";
+import { getPublicProfile, isPublished } from "@/lib/contentStore";
 import { ResearchItem } from "@/types/content";
 
 export function ResearchSection() {
-  const [researchItems, setResearchItems] = useState<ResearchItem[]>(() => getStoredProfile().research);
+  const [researchItems, setResearchItems] = useState<ResearchItem[]>(() => getPublicProfile().research);
 
   useEffect(() => {
     const handleUpdate = () => {
-      const updated = getStoredProfile();
+      const updated = getPublicProfile();
       setResearchItems(updated.research);
     };
     window.addEventListener("contentStoreUpdated", handleUpdate);
     return () => window.removeEventListener("contentStoreUpdated", handleUpdate);
   }, []);
 
-  // Filter published research (or items where status indicates published)
-  const publishedResearch = researchItems.filter((item) => {
-    const s = item.status.toLowerCase();
-    return s.includes("pub") || s === "published" || s.includes("review");
-  });
+  // Only explicitly published records belong on the public website. Pending and
+  // review records remain non-public until an approved publication status exists.
+  const publishedResearch = researchItems.filter((item) => isPublished(item.status));
 
   const [featuredResearch, ...otherResearch] = publishedResearch;
 
@@ -76,17 +74,17 @@ export function ResearchSection() {
 
                 <div className="flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-slate-100">
                   <div className="text-xs text-slate-500 font-mono">
-                    DOI: <span className="text-slate-700">{featuredResearch.doi}</span>
+                    {featuredResearch.doi && !featuredResearch.doi.endsWith("..") && <>DOI: <span className="text-slate-700">{featuredResearch.doi}</span></>}
                   </div>
                   <div className="flex items-center gap-3">
                     {featuredResearch.externalUrl && (
                       <Button href={featuredResearch.externalUrl} variant="outline" size="sm">
-                        View Publication (Demo)
+                        View Publication
                       </Button>
                     )}
                     {featuredResearch.pdfUrl && (
                       <Button href={featuredResearch.pdfUrl} variant="secondary" size="sm">
-                        PDF Document (Demo)
+                        PDF Document
                       </Button>
                     )}
                   </div>
@@ -125,11 +123,18 @@ export function ResearchSection() {
 
                     <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
                       <span className="text-[11px] text-slate-400 font-mono">
-                        DOI: {item.doi}
+                        {item.doi && !item.doi.endsWith("..") ? `DOI: ${item.doi}` : "Publication details unavailable"}
                       </span>
-                      <span className="text-xs font-semibold text-teal-800 hover:underline cursor-pointer">
-                        Details →
-                      </span>
+                      {item.externalUrl ? (
+                        <a
+                          href={item.externalUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="text-xs font-semibold text-teal-800 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 rounded"
+                        >
+                          View publication →
+                        </a>
+                      ) : null}
                     </div>
                   </div>
                 ))}

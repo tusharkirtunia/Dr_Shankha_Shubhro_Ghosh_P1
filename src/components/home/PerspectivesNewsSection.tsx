@@ -3,16 +3,16 @@
 import React, { useState, useEffect } from "react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { getStoredProfile } from "@/lib/contentStore";
+import { getPublicProfile, isPublished } from "@/lib/contentStore";
 import { PerspectiveItem, DomainNewsItem } from "@/types/content";
 
 export function PerspectivesNewsSection() {
-  const [perspectives, setPerspectives] = useState<PerspectiveItem[]>(() => getStoredProfile().perspectives);
-  const [domainNews, setDomainNews] = useState<DomainNewsItem[]>(() => getStoredProfile().domainNews);
+  const [perspectives, setPerspectives] = useState<PerspectiveItem[]>(() => getPublicProfile().perspectives);
+  const [domainNews, setDomainNews] = useState<DomainNewsItem[]>(() => getPublicProfile().domainNews);
 
   useEffect(() => {
     const handleUpdate = () => {
-      const updated = getStoredProfile();
+      const updated = getPublicProfile();
       setPerspectives(updated.perspectives);
       setDomainNews(updated.domainNews);
     };
@@ -20,14 +20,10 @@ export function PerspectivesNewsSection() {
     return () => window.removeEventListener("contentStoreUpdated", handleUpdate);
   }, []);
 
-  const publishedPerspectives = perspectives.filter(
-    (p) => p.status === "published"
-  );
+  const publishedPerspectives = perspectives.filter((p) => isPublished(p.status));
   const [featuredPerspective, ...otherPerspectives] = publishedPerspectives;
 
-  const publishedNews = domainNews.filter(
-    (n) => n.status.toLowerCase().includes("pub") || n.status === "External News"
-  );
+  const publishedNews = domainNews.filter((n) => isPublished(n.status));
 
   return (
     <section
@@ -54,7 +50,7 @@ export function PerspectivesNewsSection() {
                 Doctor Perspectives
               </h3>
               <p className="text-xs text-slate-500">
-                Authored opinion and educational analysis by Dr. Shankha Shubhro Ghosh (Demo Content)
+                No authored perspectives are currently published.
               </p>
             </div>
             <span className="text-xs font-semibold uppercase tracking-wider text-teal-800 bg-teal-50 px-3 py-1 rounded-full border border-teal-200">

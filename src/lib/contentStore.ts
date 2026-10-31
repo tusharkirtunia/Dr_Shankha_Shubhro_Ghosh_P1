@@ -1,24 +1,36 @@
 import { doctorProfile as initialDoctorProfile } from "@/data/doctorData";
 import { DoctorProfile, ResearchItem, PerspectiveItem, DomainNewsItem, TestimonialItem, MediaAsset } from "@/types/content";
 
-const STORAGE_KEY = "dr_ghosh_admin_content_v1";
+const STORAGE_KEY = "dr_ghosh_admin_content_v2";
+const LEGACY_STORAGE_KEY = "dr_ghosh_admin_content_v1";
 const ADMIN_AUTH_KEY = "dr_ghosh_admin_auth_v1";
 
 export function getStoredProfile(): DoctorProfile {
-  if (typeof window === "undefined") {
-    return initialDoctorProfile;
-  }
+  if (typeof window === "undefined") return initialDoctorProfile;
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) {
-      return initialDoctorProfile;
+    const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY);
+    if (!raw) return initialDoctorProfile;
+    // Persisted admin content is authoritative. Text such as "Demo" or
+    // "Placeholder" is valid content and must not be used to delete records.
+    const parsed = JSON.parse(raw) as Partial<DoctorProfile>;
+    if (!localStorage.getItem(STORAGE_KEY) && localStorage.getItem(LEGACY_STORAGE_KEY)) {
+      parsed.research = parsed.research?.filter((item) => item.id !== "demo");
+      parsed.perspectives = parsed.perspectives?.filter((item) => item.id !== "fake");
     }
-    const parsed = JSON.parse(raw);
     return { ...initialDoctorProfile, ...parsed };
   } catch (e) {
     console.error("Failed to load stored profile:", e);
     return initialDoctorProfile;
   }
+}
+
+/** Public content reads the same browser-local prototype store as the admin. */
+export function getPublicProfile(): DoctorProfile {
+  return getStoredProfile();
+}
+
+export function isPublished(status: string | undefined): boolean {
+  return (status || "").trim().toLowerCase() === "published";
 }
 
 export function saveStoredProfile(profile: DoctorProfile): void {
@@ -59,17 +71,19 @@ export function getResearchItems(): ResearchItem[] {
   return getStoredProfile().research;
 }
 
-export function saveResearchItem(item: ResearchItem): void {
+export function saveResearchItem(item: ResearchItem): ResearchItem {
   const profile = getStoredProfile();
   const index = profile.research.findIndex((r) => r.id === item.id);
-  let updatedResearch: ResearchItem[];
-  if (index >= 0) {
-    updatedResearch = [...profile.research];
-    updatedResearch[index] = item;
-  } else {
-    updatedResearch = [item, ...profile.research];
-  }
+  const updatedResearch = index >= 0
+    ? profile.research.map((record, recordIndex) => recordIndex === index ? item : record)
+    : [item, ...profile.research];
+
   saveStoredProfile({ ...profile, research: updatedResearch });
+  const persisted = getStoredProfile().research.find((record) => record.id === item.id);
+  if (!persisted || persisted.status !== item.status) {
+    throw new Error("Research publication could not be verified after saving.");
+  }
+  return persisted;
 }
 
 export function deleteResearchItem(id: string): void {

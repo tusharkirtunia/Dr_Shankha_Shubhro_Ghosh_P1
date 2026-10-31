@@ -121,7 +121,7 @@ export function AdminLayout({ children, title }: AdminLayoutProps) {
                   key={item.href}
                   href={item.href}
                   onClick={() => setSidebarOpen(false)}
-                  className={`flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-colors ${
+                  className={`flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-300 ${
                     isActive
                       ? "bg-teal-800 text-white shadow-xs"
                       : "text-teal-100 hover:bg-teal-900/60 hover:text-white"
@@ -146,7 +146,7 @@ export function AdminLayout({ children, title }: AdminLayoutProps) {
             <span>↗</span>
           </Link>
           <div className="flex items-center justify-between pt-2 text-xs text-teal-400/60 px-1">
-            <span>Demo Persistence</span>
+            <span>Browser-local only</span>
             <button
               onClick={handleLogout}
               className="text-amber-400 hover:underline font-medium"
@@ -169,7 +169,7 @@ export function AdminLayout({ children, title }: AdminLayoutProps) {
               </span>
             </div>
             <p className="text-xs text-slate-500 mt-0.5">
-              Admin-managed updates propagate directly to the public website prototype.
+              Browser-local demo content is shared with the public website in this browser.
             </p>
           </div>
 

@@ -20,14 +20,9 @@ const serifFont = Playfair_Display({
 export const metadata: Metadata = {
   title: "Dr. Shankha Shubhro Ghosh | Radiologist | Kolkata",
   description: "Official clinical portfolio and diagnostic radiology consultation prototype for Dr. Shankha Shubhro Ghosh in Kolkata.",
-  metadataBase: new URL("https://drshankhashubhroghosh.example.com"),
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     title: "Dr. Shankha Shubhro Ghosh | Radiologist | Kolkata",
     description: "Clinical portfolio and diagnostic radiology consultation prototype for Dr. Shankha Shubhro Ghosh in Kolkata.",
-    url: "https://drshankhashubhroghosh.example.com",
     siteName: "Dr. Shankha Shubhro Ghosh Clinical Portfolio",
     locale: "en_IN",
     type: "website",

@@ -15,6 +15,7 @@ export default function AdminResearchPage() {
   const [isCreating, setIsCreating] = useState(false);
   const [successMsg, setSuccessMsg] = useState("");
   const [errorMsg, setErrorMsg] = useState("");
+  const [isSaving, setIsSaving] = useState(false);
 
   useEffect(() => {
     const handleUpdate = () => setResearchList(getResearchItems());
@@ -34,7 +35,7 @@ export default function AdminResearchPage() {
       doi: "10.1000/demo.doi.2026.new",
       externalUrl: "#",
       pdfUrl: "#",
-      status: "Published (Demo)",
+      status: "draft",
     });
     setIsCreating(true);
     setErrorMsg("");
@@ -46,20 +47,40 @@ export default function AdminResearchPage() {
     setErrorMsg("");
   };
 
-  const handleSave = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!editingItem) return;
+  const persistResearch = (status: ResearchItem["status"], successMessage: string) => {
+    if (!editingItem || isSaving) return;
     if (!editingItem.title.trim() || !editingItem.abstract.trim()) {
       setErrorMsg("Title and abstract are required fields.");
       return;
     }
+
+    setIsSaving(true);
     setErrorMsg("");
-    saveResearchItem(editingItem);
-    setSuccessMsg(isCreating ? "Research paper created successfully." : "Research paper updated successfully.");
-    setEditingItem(null);
-    setIsCreating(false);
-    setResearchList(getResearchItems());
-    setTimeout(() => setSuccessMsg(""), 4000);
+    try {
+      saveResearchItem({ ...editingItem, status });
+      setSuccessMsg(successMessage);
+      setEditingItem(null);
+      setIsCreating(false);
+      setResearchList(getResearchItems());
+      setTimeout(() => setSuccessMsg(""), 4000);
+    } catch (error) {
+      setErrorMsg(error instanceof Error ? error.message : "Unable to save publication. Please try again.");
+    } finally {
+      setIsSaving(false);
+    }
+  };
+
+  const handleSave = (e: React.FormEvent) => {
+    e.preventDefault();
+    const status = editingItem?.status === "published" ? "published" : "draft";
+    const message = status === "published"
+      ? "Publication updated successfully."
+      : "Publication saved as draft.";
+    persistResearch(status, message);
+  };
+
+  const handlePublish = () => {
+    persistResearch("published", "Publication published successfully.");
   };
 
   const handleDelete = (id: string) => {
@@ -72,12 +93,16 @@ export default function AdminResearchPage() {
   };
 
   const handleTogglePublish = (item: ResearchItem) => {
-    const isPublished = item.status.toLowerCase().includes("pub");
-    const newStatus = isPublished ? "Draft (Demo)" : "Published (Demo)";
+    const isPublished = item.status.toLowerCase() === "published";
+    const newStatus = isPublished ? "draft" : "published";
     const updated = { ...item, status: newStatus };
-    saveResearchItem(updated);
-    setSuccessMsg(`Research status changed to: ${newStatus}`);
-    setResearchList(getResearchItems());
+    try {
+      saveResearchItem(updated);
+      setSuccessMsg(newStatus === "published" ? "Publication published successfully." : "Publication moved to drafts.");
+      setResearchList(getResearchItems());
+    } catch (error) {
+      setErrorMsg(error instanceof Error ? error.message : "Unable to save publication. Please try again.");
+    }
     setTimeout(() => setSuccessMsg(""), 4000);
   };
 
@@ -198,9 +223,8 @@ export default function AdminResearchPage() {
                     onChange={(e) => setEditingItem({ ...editingItem, status: e.target.value })}
                     className="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl text-sm focus:ring-2 focus:ring-teal-500 focus:outline-hidden bg-white"
                   >
-                    <option value="Published (Demo)">Published (Demo)</option>
-                    <option value="In Review (Demo)">In Review (Demo)</option>
-                    <option value="Draft (Demo)">Draft (Demo)</option>
+                    <option value="published">Published (Public)</option>
+                    <option value="draft">Draft (Private)</option>
                   </select>
                 </div>
               </div>
@@ -258,9 +282,18 @@ export default function AdminResearchPage() {
                 </button>
                 <button
                   type="submit"
-                  className="px-6 py-2 bg-teal-800 text-white rounded-xl text-xs font-semibold hover:bg-teal-900 transition-colors shadow-xs"
+                  disabled={isSaving}
+                  className="px-5 py-2 border border-slate-300 text-slate-700 rounded-xl text-xs font-semibold hover:bg-slate-50 transition-colors disabled:opacity-50"
                 >
-                  Save Research Item
+                  {isSaving ? "Saving…" : "Save as Draft"}
+                </button>
+                <button
+                  type="button"
+                  disabled={isSaving}
+                  onClick={handlePublish}
+                  className="px-6 py-2 bg-teal-800 text-white rounded-xl text-xs font-semibold hover:bg-teal-900 transition-colors shadow-xs disabled:opacity-50"
+                >
+                  {isSaving ? "Publishing…" : "Publish Publication"}
                 </button>
               </div>
             </form>

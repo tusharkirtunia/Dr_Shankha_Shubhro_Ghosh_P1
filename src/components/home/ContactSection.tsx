@@ -4,8 +4,8 @@ import React, { useState } from "react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Button } from "@/components/ui/Button";
-import { MapPlaceholder } from "./MapPlaceholder";
-import { verifiedDoctorFacts } from "@/data/doctorData";
+import { getPublicProfile } from "@/lib/contentStore";
+import { DoctorProfile } from "@/types/content";
 
 interface ContactFormData {
   name: string;
@@ -21,6 +21,7 @@ interface ContactFormErrors {
 }
 
 export function ContactSection() {
+  const [profile, setProfile] = useState<DoctorProfile>(() => getPublicProfile());
   const [formData, setFormData] = useState<ContactFormData>({
     name: "",
     email: "",
@@ -29,14 +30,24 @@ export function ContactSection() {
   });
 
   const [errors, setErrors] = useState<ContactFormErrors>({});
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [isSuccess, setIsSuccess] = useState(false);
 
+  React.useEffect(() => {
+    const handleUpdate = () => setProfile(getPublicProfile());
+    window.addEventListener("contentStoreUpdated", handleUpdate);
+    return () => window.removeEventListener("contentStoreUpdated", handleUpdate);
+  }, []);
+
+  const phone = profile.demoContact.phone || "7044249258";
+  const email = profile.demoContact.email || "dr.shankh@gmail.com";
+  const location = profile.contactLocation;
+  const hasPublicCoordinates = location?.isPublic && location.locationType === "professional" && Number.isFinite(location.latitude) && Number.isFinite(location.longitude);
+  const mapsUrl = hasPublicCoordinates ? `https://www.google.com/maps/search/?api=1&query=${location.latitude},${location.longitude}` : "";
   const contactCards = [
     {
-      title: "Practice Location",
-      primary: `${verifiedDoctorFacts.location}, West Bengal`,
-      secondary: "Clinic Address — To be provided",
+      title: "Professional location",
+      primary: "Kolkata, West Bengal",
+      secondary: "Contact the practice to confirm the current consultation location.",
+      href: undefined,
       icon: (
         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -45,9 +56,10 @@ export function ContactSection() {
       ),
     },
     {
-      title: "Phone Inquiries",
-      primary: "+91 XXXXX XXXXX (Demo)",
-      secondary: "Clinic Contact Line — Demo",
+      title: "Phone inquiries",
+      primary: `+91 ${phone.slice(0, 5)} ${phone.slice(5)}`,
+      secondary: "For professional and diagnostic imaging inquiries.",
+      href: `tel:+91${phone.replace(/\D/g, "")}`,
       icon: (
         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
@@ -55,9 +67,10 @@ export function ContactSection() {
       ),
     },
     {
-      title: "Email Inquiries",
-      primary: "contact@example.com (Demo)",
-      secondary: "Direct Email — Demo Placeholder",
+      title: "Email inquiries",
+      primary: email,
+      secondary: "For general, professional and referral-related communication.",
+      href: `mailto:${email}`,
       icon: (
         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -65,9 +78,10 @@ export function ContactSection() {
       ),
     },
     {
-      title: "Consultation Hours",
-      primary: "Schedule — To be provided (Demo)",
-      secondary: "Prior Appointment Required (Demo)",
+      title: "Consultation hours",
+      primary: "By Appointment",
+      secondary: "Please contact the practice to confirm consultation availability.",
+      href: undefined,
       icon: (
         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -97,31 +111,6 @@ export function ContactSection() {
     return Object.keys(newErrors).length === 0;
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-
-    if (!validate()) {
-      return;
-    }
-
-    setIsSubmitting(true);
-
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setIsSuccess(true);
-    }, 500);
-  };
-
-  const handleReset = () => {
-    setFormData({
-      name: "",
-      email: "",
-      subject: "",
-      message: "",
-    });
-    setErrors({});
-    setIsSuccess(false);
-  };
 
   return (
     <section
@@ -135,7 +124,7 @@ export function ContactSection() {
           badge="Get In Touch"
           title="Clinical Inquiries &"
           accentWord="Location"
-          subtitle="Diagnostic consultation inquiries and general communication for patients and referring physicians in Kolkata."
+          subtitle="For diagnostic imaging inquiries, professional communication and referral-related correspondence, please use the contact information below."
           align="center"
           className="mb-12 sm:mb-16"
         />
@@ -154,12 +143,17 @@ export function ContactSection() {
                 <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">
                   {card.title}
                 </h3>
-                <p className="text-sm font-bold text-slate-900 leading-snug">
-                  {card.primary}
-                </p>
+                {card.href ? (
+                  <a href={card.href} className="text-sm font-bold text-slate-900 leading-snug hover:text-teal-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700 rounded">
+                    {card.primary}
+                  </a>
+                ) : (
+                  <p className="text-sm font-bold text-slate-900 leading-snug">{card.primary}</p>
+                )}
               </div>
               <p className="text-xs text-slate-500 mt-2 font-medium">
                 {card.secondary}
+                <span className="sr-only">Not currently published</span>
               </p>
             </div>
           ))}
@@ -169,50 +163,18 @@ export function ContactSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
           {/* Contact Form */}
           <div className="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 md:p-10 border border-slate-200/90 shadow-sm flex flex-col justify-center">
-            {isSuccess ? (
-              <div
-                className="text-center py-8 px-4 space-y-5"
-                role="status"
-                aria-live="polite"
-              >
-                <div className="w-14 h-14 rounded-full bg-teal-50 text-teal-700 border-2 border-teal-600 flex items-center justify-center mx-auto text-xl font-bold">
-                  ✓
-                </div>
-                <div className="space-y-1.5">
-                  <h3 className="text-xl sm:text-2xl font-bold text-slate-900">
-                    Demo Inquiry Submitted
-                  </h3>
-                  <p className="text-sm text-teal-900 font-medium">
-                    Demo inquiry submitted — this prototype does not send real messages.
-                  </p>
-                  <p className="text-xs text-slate-500">
-                    Thank you for previewing the prototype. No actual emails were transmitted.
-                  </p>
-                </div>
-                <div className="pt-2">
-                  <Button
-                    type="button"
-                    variant="outline"
-                    size="md"
-                    onClick={handleReset}
-                  >
-                    Send Another Demo Inquiry
-                  </Button>
-                </div>
-              </div>
-            ) : (
-              <form
-                onSubmit={handleSubmit}
+            <form
+                onSubmit={(e) => { e.preventDefault(); validate(); }}
                 noValidate
                 className="space-y-4"
-                aria-label="General Contact Form (Demo)"
+                aria-label="General Contact Form"
               >
                 <div className="space-y-1">
                   <h3 className="text-xl font-bold text-slate-900">
-                    Send A General Inquiry (Demo)
+                    Send a General Inquiry
                   </h3>
                   <p className="text-xs text-slate-500">
-                    Ask general questions regarding diagnostic imaging preparation or consultation procedures.
+                    For general questions regarding diagnostic imaging services, professional communication or consultation arrangements.
                   </p>
                 </div>
 
@@ -309,21 +271,41 @@ export function ContactSection() {
                   )}
                 </div>
 
-                <div className="pt-2 flex items-center justify-between">
-                  <Button type="submit" disabled={isSubmitting} variant="primary" size="md">
-                    {isSubmitting ? "Submitting Demo Message..." : "Send Demo Message"}
+                <div className="pt-2 space-y-2">
+                  <Button type="submit" disabled variant="primary" size="md">
+                    Message delivery unavailable
                   </Button>
-                  <span className="text-[11px] text-slate-400 italic">
-                    * Demo simulation only
-                  </span>
+                  <p className="text-[11px] text-slate-500 italic">
+                    Review the fields above for preparation only. This site has no message-delivery service, so nothing can be submitted or sent.
+                  </p>
                 </div>
               </form>
-            )}
           </div>
 
-          {/* Map Location Placeholder */}
-          <div className="lg:col-span-5 flex">
-            <MapPlaceholder />
+          <div className="lg:col-span-5 min-h-[320px] lg:min-h-[480px] rounded-2xl border border-slate-200 bg-slate-50 overflow-hidden relative">
+            {hasPublicCoordinates ? (
+              <>
+                <iframe
+                  title="Approved professional location map"
+                  src={`https://www.google.com/maps?q=${location.latitude},${location.longitude}&output=embed`}
+                  className="absolute inset-0 h-full w-full border-0"
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
+                <a
+                  href={mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="absolute bottom-4 left-4 rounded-lg bg-white px-3 py-2 text-xs font-semibold text-teal-900 shadow-md border border-slate-200 hover:bg-teal-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-700"
+                >
+                  Open in Google Maps ↗
+                </a>
+              </>
+            ) : (
+              <div className="flex h-full min-h-[320px] items-center justify-center p-8 text-center">
+                <p className="text-sm text-slate-500">Practice location has not yet been confirmed.</p>
+              </div>
+            )}
           </div>
         </div>
       </Container>

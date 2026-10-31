@@ -6,7 +6,7 @@ import { verifiedDoctorFacts } from "@/data/doctorData";
 
 export function Hero() {
   return (
-    <section className="relative pt-8 pb-16 md:pt-14 md:pb-24 lg:pt-20 lg:pb-32 overflow-hidden bg-gradient-to-b from-[#fbfbf9] via-[#f7f9f8] to-[#fbfbf9]">
+    <section className="relative pt-10 pb-14 md:pt-16 md:pb-20 lg:pt-20 lg:pb-24 overflow-hidden bg-gradient-to-b from-[#fbfbf9] via-[#f7f9f8] to-[#fbfbf9]">
       {/* Decorative ambient background accents */}
       <div
         className="absolute top-0 right-1/4 w-96 h-96 bg-teal-100/40 rounded-full blur-3xl pointer-events-none -z-10"
@@ -20,37 +20,38 @@ export function Hero() {
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           {/* Left Column: Hero Text & Actions */}
-          <div className="lg:col-span-7 flex flex-col items-start text-left space-y-6">
-            {/* Status / Specialty Pill */}
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200/80 shadow-xs">
-              <span className="w-2 h-2 rounded-full bg-teal-600"></span>
-              <span className="text-xs font-semibold uppercase tracking-wider text-teal-900">
-                {verifiedDoctorFacts.profession} • {verifiedDoctorFacts.location}
-              </span>
+          <div className="lg:col-span-7 flex flex-col items-start text-left space-y-5">
+            {/* Editorial specialty introduction */}
+            <div className="space-y-2">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-700">
+                Clinical Excellence in
+              </p>
+              <p className="text-[28px] sm:text-[32px] md:text-[35px] lg:text-[38px] font-bold tracking-tight text-[#101b32] leading-[1.15]">
+                <span className="font-serif italic font-normal text-teal-800">Diagnostic</span>{" "}
+                Radiology & Imaging
+              </p>
             </div>
 
-            {/* Main Headline with Signature Italic Serif Accent */}
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.12]">
-              Clinical Excellence in{" "}
-              <span className="font-serif italic font-normal text-teal-800">
-                Diagnostic
-              </span>{" "}
-              Radiology & Imaging
-            </h1>
-
-            {/* Doctor Identity & Introductory Statement */}
+            {/* Doctor identity and professional summary */}
             <div className="space-y-3">
-              <p className="text-lg sm:text-xl font-semibold text-slate-800">
-                {verifiedDoctorFacts.name}
-              </p>
-              <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
-                Providing comprehensive diagnostic radiology consultations and medical imaging interpretations
-                with precision and patient-centered focus in Kolkata.
+              <div className="space-y-0.5">
+                <h1 className="text-[28px] sm:text-[32px] md:text-[35px] lg:text-[40px] font-extrabold tracking-tight text-[#101b32] leading-[1.15]">
+                  {verifiedDoctorFacts.name}
+                </h1>
+                <p className="text-base sm:text-lg font-semibold leading-[1.4] text-teal-800">
+                  Consultant Radiologist
+                </p>
+                <p className="text-sm sm:text-[15px] font-medium leading-[1.5] tracking-[0.006em] text-slate-700">
+                  MD (NRS Kolkata), MBBS, DLO (ENT)
+                </p>
+              </div>
+              <p className="max-w-2xl text-sm sm:text-[15px] text-slate-600 leading-[1.65]">
+                Board-certified radiologist with over 3 years of experience in diagnostic imaging and interventional radiology. Proficient in interpreting a wide range of imaging modalities, including MRI, CT, X-ray, and ultrasound. Committed to delivering accurate diagnoses and collaborating with multidisciplinary teams to enhance patient care. Actively engaged in continuous professional development and research to stay abreast of advancements in radiology.
               </p>
             </div>
 
             {/* Action Buttons */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2 w-full sm:w-auto">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1 w-full sm:w-auto">
               <Button
                 href="#contact"
                 variant="primary"
@@ -71,7 +72,7 @@ export function Hero() {
             </div>
 
             {/* Trust & Location Summary Strip */}
-            <div className="pt-6 border-t border-slate-200/80 grid grid-cols-1 sm:grid-cols-2 gap-4 w-full max-w-lg">
+            <div className="pt-6 mt-1 border-t border-slate-200/80 grid grid-cols-1 sm:grid-cols-2 gap-4 w-full max-w-lg">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-teal-100 flex items-center justify-center text-teal-800 shrink-0">
                   <svg

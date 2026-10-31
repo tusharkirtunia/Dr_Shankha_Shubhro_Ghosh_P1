@@ -3,8 +3,6 @@ import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/home/Hero";
 import { AboutSection } from "@/components/home/AboutSection";
 import { ResearchSection } from "@/components/home/ResearchSection";
-import { PerspectivesNewsSection } from "@/components/home/PerspectivesNewsSection";
-import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { ContactSection } from "@/components/home/ContactSection";
 
 export default function Home() {
@@ -20,8 +18,6 @@ export default function Home() {
         <ResearchSection />
 
         {/* Scroll Stage 3 — Knowledge + Human Impact + Contact */}
-        <PerspectivesNewsSection />
-        <TestimonialsSection />
         <ContactSection />
       </main>
       <Footer />
