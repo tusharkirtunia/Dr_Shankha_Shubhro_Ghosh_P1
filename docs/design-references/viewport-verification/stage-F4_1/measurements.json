@@ -1,0 +1,1303 @@
+{
+  "1672x941": [
+    {
+      "groupIndex": 0,
+      "section": {
+        "top": 52.1875,
+        "bottom": 888.53125,
+        "height": 836.34375
+      },
+      "controls": {
+        "top": 638.1875,
+        "bottom": 646.1875
+      },
+      "cards": [
+        {
+          "name": "Mira Sen",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Arun Das",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Nila Roy",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 148.51809692382812,
+        "bottom": 648.51806640625,
+        "height": 499.9999694824219,
+        "width": 440
+      },
+      "gallery": {
+        "top": 660.4429321289062,
+        "bottom": 792.7866821289062,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": 52.51810073852539,
+        "bottom": 888.8618507385254,
+        "height": 836.34375,
+        "width": 1672
+      }
+    },
+    {
+      "groupIndex": 1,
+      "section": {
+        "top": 52.1875,
+        "bottom": 888.53125,
+        "height": 836.34375
+      },
+      "controls": {
+        "top": 638.1875,
+        "bottom": 646.1875
+      },
+      "cards": [
+        {
+          "name": "Rohan Ghosh",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Tara Bose",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Ishaan Paul",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 148.51809692382812,
+        "bottom": 648.51806640625,
+        "height": 499.9999694824219,
+        "width": 440
+      },
+      "gallery": {
+        "top": 660.4429321289062,
+        "bottom": 792.7866821289062,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": 52.51810073852539,
+        "bottom": 888.8618507385254,
+        "height": 836.34375,
+        "width": 1672
+      }
+    },
+    {
+      "groupIndex": 2,
+      "section": {
+        "top": 52.1875,
+        "bottom": 888.53125,
+        "height": 836.34375
+      },
+      "controls": {
+        "top": 638.1875,
+        "bottom": 646.1875
+      },
+      "cards": [
+        {
+          "name": "Rina Dey",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Kabir Sen",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Maya Roy",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 148.51809692382812,
+        "bottom": 648.51806640625,
+        "height": 499.9999694824219,
+        "width": 440
+      },
+      "gallery": {
+        "top": 660.4429321289062,
+        "bottom": 792.7866821289062,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": 52.51810073852539,
+        "bottom": 888.8618507385254,
+        "height": 836.34375,
+        "width": 1672
+      }
+    },
+    {
+      "groupIndex": 3,
+      "section": {
+        "top": 52.1875,
+        "bottom": 888.53125,
+        "height": 836.34375
+      },
+      "controls": {
+        "top": 638.1875,
+        "bottom": 646.1875
+      },
+      "cards": [
+        {
+          "name": "Dev Bose",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Anika Das",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Mira Sen",
+          "top": 378.1875,
+          "bottom": 590.1875,
+          "height": 212,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 148.51809692382812,
+        "bottom": 648.51806640625,
+        "height": 499.9999694824219,
+        "width": 440
+      },
+      "gallery": {
+        "top": 660.4429321289062,
+        "bottom": 792.7866821289062,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": 52.51810073852539,
+        "bottom": 888.8618507385254,
+        "height": 836.34375,
+        "width": 1672
+      }
+    }
+  ],
+  "1536x864": [
+    {
+      "groupIndex": 0,
+      "section": {
+        "top": 13.796875,
+        "bottom": 850.140625,
+        "height": 836.34375
+      },
+      "controls": {
+        "top": 599.796875,
+        "bottom": 607.796875
+      },
+      "cards": [
+        {
+          "name": "Mira Sen",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Arun Das",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Nila Roy",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 110.1541519165039,
+        "bottom": 610.154182434082,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 622.0729370117188,
+        "bottom": 754.4166870117188,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": 14.154151916503906,
+        "bottom": 850.4979019165039,
+        "height": 836.34375,
+        "width": 1536
+      }
+    },
+    {
+      "groupIndex": 1,
+      "section": {
+        "top": 13.796875,
+        "bottom": 850.140625,
+        "height": 836.34375
+      },
+      "controls": {
+        "top": 599.796875,
+        "bottom": 607.796875
+      },
+      "cards": [
+        {
+          "name": "Rohan Ghosh",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Tara Bose",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Ishaan Paul",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 110.1541519165039,
+        "bottom": 610.154182434082,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 622.0729370117188,
+        "bottom": 754.4166870117188,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": 14.154151916503906,
+        "bottom": 850.4979019165039,
+        "height": 836.34375,
+        "width": 1536
+      }
+    },
+    {
+      "groupIndex": 2,
+      "section": {
+        "top": 13.796875,
+        "bottom": 850.140625,
+        "height": 836.34375
+      },
+      "controls": {
+        "top": 599.796875,
+        "bottom": 607.796875
+      },
+      "cards": [
+        {
+          "name": "Rina Dey",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Kabir Sen",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Maya Roy",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 110.1541519165039,
+        "bottom": 610.154182434082,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 622.0729370117188,
+        "bottom": 754.4166870117188,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": 14.154151916503906,
+        "bottom": 850.4979019165039,
+        "height": 836.34375,
+        "width": 1536
+      }
+    },
+    {
+      "groupIndex": 3,
+      "section": {
+        "top": 13.796875,
+        "bottom": 850.140625,
+        "height": 836.34375
+      },
+      "controls": {
+        "top": 599.796875,
+        "bottom": 607.796875
+      },
+      "cards": [
+        {
+          "name": "Dev Bose",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Anika Das",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        },
+        {
+          "name": "Mira Sen",
+          "top": 339.796875,
+          "bottom": 551.796875,
+          "height": 212,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 110.1541519165039,
+        "bottom": 610.154182434082,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 622.0729370117188,
+        "bottom": 754.4166870117188,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": 14.154151916503906,
+        "bottom": 850.4979019165039,
+        "height": 836.34375,
+        "width": 1536
+      }
+    }
+  ],
+  "1024x900": [
+    {
+      "groupIndex": 0,
+      "section": {
+        "top": 99.875,
+        "bottom": 800.875,
+        "height": 701
+      },
+      "controls": {
+        "top": 696.875,
+        "bottom": 704.875
+      },
+      "cards": [
+        {
+          "name": "Mira Sen",
+          "top": 453.875,
+          "bottom": 648.875,
+          "height": 195,
+          "width": 220
+        },
+        {
+          "name": "Arun Das",
+          "top": 453.875,
+          "bottom": 648.875,
+          "height": 195,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 196.69140625,
+        "bottom": 542.14453125,
+        "height": 345.453125,
+        "width": 304
+      },
+      "gallery": {
+        "top": 553.958984375,
+        "bottom": 665.958984375,
+        "height": 112,
+        "width": 304
+      },
+      "halo": {
+        "top": 100.69140625,
+        "bottom": 801.69140625,
+        "height": 701,
+        "width": 1024
+      }
+    },
+    {
+      "groupIndex": 1,
+      "section": {
+        "top": 99.875,
+        "bottom": 800.875,
+        "height": 701
+      },
+      "controls": {
+        "top": 696.875,
+        "bottom": 704.875
+      },
+      "cards": [
+        {
+          "name": "Rohan Ghosh",
+          "top": 453.875,
+          "bottom": 648.875,
+          "height": 195,
+          "width": 220
+        },
+        {
+          "name": "Tara Bose",
+          "top": 453.875,
+          "bottom": 648.875,
+          "height": 195,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 196.69140625,
+        "bottom": 542.14453125,
+        "height": 345.453125,
+        "width": 304
+      },
+      "gallery": {
+        "top": 553.958984375,
+        "bottom": 665.958984375,
+        "height": 112,
+        "width": 304
+      },
+      "halo": {
+        "top": 100.69140625,
+        "bottom": 801.69140625,
+        "height": 701,
+        "width": 1024
+      }
+    },
+    {
+      "groupIndex": 2,
+      "section": {
+        "top": 99.875,
+        "bottom": 800.875,
+        "height": 701
+      },
+      "controls": {
+        "top": 696.875,
+        "bottom": 704.875
+      },
+      "cards": [
+        {
+          "name": "Rina Dey",
+          "top": 453.875,
+          "bottom": 648.875,
+          "height": 195,
+          "width": 220
+        },
+        {
+          "name": "Kabir Sen",
+          "top": 453.875,
+          "bottom": 648.875,
+          "height": 195,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 196.69140625,
+        "bottom": 542.14453125,
+        "height": 345.453125,
+        "width": 304
+      },
+      "gallery": {
+        "top": 553.958984375,
+        "bottom": 665.958984375,
+        "height": 112,
+        "width": 304
+      },
+      "halo": {
+        "top": 100.69140625,
+        "bottom": 801.69140625,
+        "height": 701,
+        "width": 1024
+      }
+    },
+    {
+      "groupIndex": 3,
+      "section": {
+        "top": 99.875,
+        "bottom": 800.875,
+        "height": 701
+      },
+      "controls": {
+        "top": 696.875,
+        "bottom": 704.875
+      },
+      "cards": [
+        {
+          "name": "Dev Bose",
+          "top": 453.875,
+          "bottom": 648.875,
+          "height": 195,
+          "width": 220
+        },
+        {
+          "name": "Anika Das",
+          "top": 453.875,
+          "bottom": 648.875,
+          "height": 195,
+          "width": 220
+        }
+      ],
+      "mri": {
+        "top": 196.69140625,
+        "bottom": 542.14453125,
+        "height": 345.453125,
+        "width": 304
+      },
+      "gallery": {
+        "top": 553.958984375,
+        "bottom": 665.958984375,
+        "height": 112,
+        "width": 304
+      },
+      "halo": {
+        "top": 100.69140625,
+        "bottom": 801.69140625,
+        "height": 701,
+        "width": 1024
+      }
+    }
+  ],
+  "820x900": [
+    {
+      "groupIndex": 0,
+      "section": {
+        "top": -222.0625,
+        "bottom": 1122.28125,
+        "height": 1344.34375
+      },
+      "controls": {
+        "top": 293.9375,
+        "bottom": 301.9375
+      },
+      "cards": [
+        {
+          "name": "Mira Sen",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 348
+        },
+        {
+          "name": "Arun Das",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 348
+        }
+      ],
+      "mri": {
+        "top": 375.8172302246094,
+        "bottom": 875.8172607421875,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 889.2081909179688,
+        "bottom": 1021.5519409179688,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": -228.18275451660156,
+        "bottom": 1116.1609954833984,
+        "height": 1344.34375,
+        "width": 820
+      }
+    },
+    {
+      "groupIndex": 1,
+      "section": {
+        "top": -222.0625,
+        "bottom": 1122.28125,
+        "height": 1344.34375
+      },
+      "controls": {
+        "top": 293.9375,
+        "bottom": 301.9375
+      },
+      "cards": [
+        {
+          "name": "Rohan Ghosh",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 348
+        },
+        {
+          "name": "Tara Bose",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 348
+        }
+      ],
+      "mri": {
+        "top": 375.8172302246094,
+        "bottom": 875.8172607421875,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 889.2081909179688,
+        "bottom": 1021.5519409179688,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": -228.18275451660156,
+        "bottom": 1116.1609954833984,
+        "height": 1344.34375,
+        "width": 820
+      }
+    },
+    {
+      "groupIndex": 2,
+      "section": {
+        "top": -222.0625,
+        "bottom": 1122.28125,
+        "height": 1344.34375
+      },
+      "controls": {
+        "top": 293.9375,
+        "bottom": 301.9375
+      },
+      "cards": [
+        {
+          "name": "Rina Dey",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 348
+        },
+        {
+          "name": "Kabir Sen",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 348
+        }
+      ],
+      "mri": {
+        "top": 375.8172302246094,
+        "bottom": 875.8172607421875,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 889.2081909179688,
+        "bottom": 1021.5519409179688,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": -228.18275451660156,
+        "bottom": 1116.1609954833984,
+        "height": 1344.34375,
+        "width": 820
+      }
+    },
+    {
+      "groupIndex": 3,
+      "section": {
+        "top": -222.0625,
+        "bottom": 1122.28125,
+        "height": 1344.34375
+      },
+      "controls": {
+        "top": 293.9375,
+        "bottom": 301.9375
+      },
+      "cards": [
+        {
+          "name": "Dev Bose",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 348
+        },
+        {
+          "name": "Anika Das",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 348
+        }
+      ],
+      "mri": {
+        "top": 375.8172302246094,
+        "bottom": 875.8172607421875,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 889.2081909179688,
+        "bottom": 1021.5519409179688,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": -228.18275451660156,
+        "bottom": 1116.1609954833984,
+        "height": 1344.34375,
+        "width": 820
+      }
+    }
+  ],
+  "768x900": [
+    {
+      "groupIndex": 0,
+      "section": {
+        "top": -222.0625,
+        "bottom": 1122.28125,
+        "height": 1344.34375
+      },
+      "controls": {
+        "top": 293.9375,
+        "bottom": 301.9375
+      },
+      "cards": [
+        {
+          "name": "Mira Sen",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 324
+        },
+        {
+          "name": "Arun Das",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 324
+        }
+      ],
+      "mri": {
+        "top": 375.8172302246094,
+        "bottom": 875.8172607421875,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 889.2081909179688,
+        "bottom": 1021.5519409179688,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": -228.18275451660156,
+        "bottom": 1116.1609954833984,
+        "height": 1344.34375,
+        "width": 768
+      }
+    },
+    {
+      "groupIndex": 1,
+      "section": {
+        "top": -222.0625,
+        "bottom": 1122.28125,
+        "height": 1344.34375
+      },
+      "controls": {
+        "top": 293.9375,
+        "bottom": 301.9375
+      },
+      "cards": [
+        {
+          "name": "Rohan Ghosh",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 324
+        },
+        {
+          "name": "Tara Bose",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 324
+        }
+      ],
+      "mri": {
+        "top": 375.8172302246094,
+        "bottom": 875.8172607421875,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 889.2081909179688,
+        "bottom": 1021.5519409179688,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": -228.18275451660156,
+        "bottom": 1116.1609954833984,
+        "height": 1344.34375,
+        "width": 768
+      }
+    },
+    {
+      "groupIndex": 2,
+      "section": {
+        "top": -222.0625,
+        "bottom": 1122.28125,
+        "height": 1344.34375
+      },
+      "controls": {
+        "top": 293.9375,
+        "bottom": 301.9375
+      },
+      "cards": [
+        {
+          "name": "Rina Dey",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 324
+        },
+        {
+          "name": "Kabir Sen",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 324
+        }
+      ],
+      "mri": {
+        "top": 375.8172302246094,
+        "bottom": 875.8172607421875,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 889.2081909179688,
+        "bottom": 1021.5519409179688,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": -228.18275451660156,
+        "bottom": 1116.1609954833984,
+        "height": 1344.34375,
+        "width": 768
+      }
+    },
+    {
+      "groupIndex": 3,
+      "section": {
+        "top": -222.0625,
+        "bottom": 1122.28125,
+        "height": 1344.34375
+      },
+      "controls": {
+        "top": 293.9375,
+        "bottom": 301.9375
+      },
+      "cards": [
+        {
+          "name": "Dev Bose",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 324
+        },
+        {
+          "name": "Anika Das",
+          "top": 50.9375,
+          "bottom": 245.9375,
+          "height": 195,
+          "width": 324
+        }
+      ],
+      "mri": {
+        "top": 375.8172302246094,
+        "bottom": 875.8172607421875,
+        "height": 500.0000305175781,
+        "width": 440
+      },
+      "gallery": {
+        "top": 889.2081909179688,
+        "bottom": 1021.5519409179688,
+        "height": 132.34375,
+        "width": 365
+      },
+      "halo": {
+        "top": -228.18275451660156,
+        "bottom": 1116.1609954833984,
+        "height": 1344.34375,
+        "width": 768
+      }
+    }
+  ],
+  "390x844": [
+    {
+      "groupIndex": 0,
+      "section": {
+        "top": -160.90625,
+        "bottom": 1004.890625,
+        "height": 1165.796875
+      },
+      "controls": {
+        "top": 351.09375,
+        "bottom": 359.09375
+      },
+      "cards": [
+        {
+          "name": "Mira Sen",
+          "top": 108.09375,
+          "bottom": 303.09375,
+          "height": 195,
+          "width": 342
+        }
+      ],
+      "mri": {
+        "top": 424.4230651855469,
+        "bottom": 794.876220703125,
+        "height": 370.4531555175781,
+        "width": 326
+      },
+      "gallery": {
+        "top": 808.3922119140625,
+        "bottom": 927.7359619140625,
+        "height": 119.34375,
+        "width": 326
+      },
+      "halo": {
+        "top": -167.57693481445312,
+        "bottom": 998.2199401855469,
+        "height": 1165.796875,
+        "width": 390
+      }
+    },
+    {
+      "groupIndex": 1,
+      "section": {
+        "top": -160.90625,
+        "bottom": 1004.890625,
+        "height": 1165.796875
+      },
+      "controls": {
+        "top": 351.09375,
+        "bottom": 359.09375
+      },
+      "cards": [
+        {
+          "name": "Rohan Ghosh",
+          "top": 108.09375,
+          "bottom": 303.09375,
+          "height": 195,
+          "width": 342
+        }
+      ],
+      "mri": {
+        "top": 424.4230651855469,
+        "bottom": 794.876220703125,
+        "height": 370.4531555175781,
+        "width": 326
+      },
+      "gallery": {
+        "top": 808.3922119140625,
+        "bottom": 927.7359619140625,
+        "height": 119.34375,
+        "width": 326
+      },
+      "halo": {
+        "top": -167.57693481445312,
+        "bottom": 998.2199401855469,
+        "height": 1165.796875,
+        "width": 390
+      }
+    },
+    {
+      "groupIndex": 2,
+      "section": {
+        "top": -160.90625,
+        "bottom": 1004.890625,
+        "height": 1165.796875
+      },
+      "controls": {
+        "top": 351.09375,
+        "bottom": 359.09375
+      },
+      "cards": [
+        {
+          "name": "Rina Dey",
+          "top": 108.09375,
+          "bottom": 303.09375,
+          "height": 195,
+          "width": 342
+        }
+      ],
+      "mri": {
+        "top": 424.4230651855469,
+        "bottom": 794.876220703125,
+        "height": 370.4531555175781,
+        "width": 326
+      },
+      "gallery": {
+        "top": 808.3922119140625,
+        "bottom": 927.7359619140625,
+        "height": 119.34375,
+        "width": 326
+      },
+      "halo": {
+        "top": -167.57693481445312,
+        "bottom": 998.2199401855469,
+        "height": 1165.796875,
+        "width": 390
+      }
+    },
+    {
+      "groupIndex": 3,
+      "section": {
+        "top": -160.90625,
+        "bottom": 1004.890625,
+        "height": 1165.796875
+      },
+      "controls": {
+        "top": 351.09375,
+        "bottom": 359.09375
+      },
+      "cards": [
+        {
+          "name": "Dev Bose",
+          "top": 108.09375,
+          "bottom": 303.09375,
+          "height": 195,
+          "width": 342
+        }
+      ],
+      "mri": {
+        "top": 424.4230651855469,
+        "bottom": 794.876220703125,
+        "height": 370.4531555175781,
+        "width": 326
+      },
+      "gallery": {
+        "top": 808.3922119140625,
+        "bottom": 927.7359619140625,
+        "height": 119.34375,
+        "width": 326
+      },
+      "halo": {
+        "top": -167.57693481445312,
+        "bottom": 998.2199401855469,
+        "height": 1165.796875,
+        "width": 390
+      }
+    }
+  ],
+  "artworkParallaxVerification": [
+    {
+      "scrollY": 2200,
+      "haloVar": "-14.624700596938096px",
+      "artVar": "-9.306627652596971px",
+      "mriVar": "-5.318072944341126px",
+      "galVar": "-1.9942773541279224px",
+      "haloTransform": "matrix(1, 0, 0, 1, 0, -14.6247)",
+      "artTransform": "matrix(1, 0, 0, 1, 0, -9.30663)",
+      "mriTransform": "matrix(1, 0, 0, 1, 0, -5.31807)",
+      "galTransform": "matrix(1, 0, 0, 1, 0, -1.99428)",
+      "mriBox": {
+        "x": 1083.9281005859375,
+        "y": 799.3427734375,
+        "width": 426.800048828125,
+        "height": 485,
+        "top": 799.3427734375,
+        "right": 1510.7281494140625,
+        "bottom": 1284.3427734375,
+        "left": 1083.9281005859375
+      },
+      "galleryBox": {
+        "x": 1114.828125,
+        "y": 1301.8865966796875,
+        "width": 365,
+        "height": 132.34375,
+        "top": 1301.8865966796875,
+        "right": 1479.828125,
+        "bottom": 1434.2303466796875,
+        "left": 1114.828125
+      }
+    },
+    {
+      "scrollY": 2400,
+      "haloVar": "-10.017027057319341px",
+      "artVar": "-6.374471763748671px",
+      "mriVar": "-3.6425552935706693px",
+      "galVar": "-1.365958235089001px",
+      "haloTransform": "matrix(1, 0, 0, 1, 0, -10.017)",
+      "artTransform": "matrix(1, 0, 0, 1, 0, -6.37447)",
+      "mriTransform": "matrix(1, 0, 0, 1, 0, -3.64256)",
+      "galTransform": "matrix(1, 0, 0, 1, 0, -1.36596)",
+      "mriBox": {
+        "x": 1081.0391845703125,
+        "y": 590.6547241210938,
+        "width": 432.577880859375,
+        "height": 491.56573486328125,
+        "top": 590.6547241210938,
+        "right": 1513.6170654296875,
+        "bottom": 1082.220458984375,
+        "left": 1081.0391845703125
+      },
+      "galleryBox": {
+        "x": 1114.828125,
+        "y": 1105.447021484375,
+        "width": 365,
+        "height": 132.34375,
+        "top": 1105.447021484375,
+        "right": 1479.828125,
+        "bottom": 1237.790771484375,
+        "left": 1114.828125
+      }
+    },
+    {
+      "scrollY": 2600,
+      "haloVar": "-5.409696702622709px",
+      "artVar": "-3.44253426530536px",
+      "mriVar": "-1.9671624373173486px",
+      "galVar": "-0.7376859139940057px",
+      "haloTransform": "matrix(1, 0, 0, 1, 0, -5.4097)",
+      "artTransform": "matrix(1, 0, 0, 1, 0, -3.44253)",
+      "mriTransform": "matrix(1, 0, 0, 1, 0, -1.96716)",
+      "galTransform": "matrix(1, 0, 0, 1, 0, -0.737686)",
+      "mriBox": {
+        "x": 1077.48876953125,
+        "y": 378.544189453125,
+        "width": 439.6787109375,
+        "height": 499.6348876953125,
+        "top": 378.544189453125,
+        "right": 1517.16748046875,
+        "bottom": 878.1790771484375,
+        "left": 1077.48876953125
+      },
+      "galleryBox": {
+        "x": 1114.828125,
+        "y": 892.5680541992188,
+        "width": 365,
+        "height": 132.34368896484375,
+        "top": 892.5680541992188,
+        "right": 1479.828125,
+        "bottom": 1024.9117431640625,
+        "left": 1114.828125
+      }
+    },
+    {
+      "scrollY": 2800,
+      "haloVar": "-0.8023677748904092px",
+      "artVar": "-0.5105976749302604px",
+      "mriVar": "-0.2917700999601488px",
+      "galVar": "-0.1094137874850558px",
+      "haloTransform": "matrix(1, 0, 0, 1, 0, -0.802368)",
+      "artTransform": "matrix(1, 0, 0, 1, 0, -0.510598)",
+      "mriTransform": "matrix(1, 0, 0, 1, 0, -0.29177)",
+      "galTransform": "matrix(1, 0, 0, 1, 0, -0.109414)",
+      "mriBox": {
+        "x": 1077.328125,
+        "y": 182.3851318359375,
+        "width": 440,
+        "height": 500,
+        "top": 182.3851318359375,
+        "right": 1517.328125,
+        "bottom": 682.3851318359375,
+        "left": 1077.328125
+      },
+      "galleryBox": {
+        "x": 1114.828125,
+        "y": 694.5675048828125,
+        "width": 365,
+        "height": 132.34375,
+        "top": 694.5675048828125,
+        "right": 1479.828125,
+        "bottom": 826.9112548828125,
+        "left": 1114.828125
+      }
+    },
+    {
+      "scrollY": 3000,
+      "haloVar": "3.8049621338798696px",
+      "artVar": "2.421339539741735px",
+      "mriVar": "1.3836225941381344px",
+      "galVar": "0.5188584728018004px",
+      "haloTransform": "matrix(1, 0, 0, 1, 0, 3.80496)",
+      "artTransform": "matrix(1, 0, 0, 1, 0, 2.42134)",
+      "mriTransform": "matrix(1, 0, 0, 1, 0, 1.38362)",
+      "galTransform": "matrix(1, 0, 0, 1, 0, 0.518858)",
+      "mriBox": {
+        "x": 1077.328125,
+        "y": -13.007537841796875,
+        "width": 440,
+        "height": 500.0000305175781,
+        "top": -13.007537841796875,
+        "right": 1517.328125,
+        "bottom": 486.99249267578125,
+        "left": 1077.328125
+      },
+      "galleryBox": {
+        "x": 1114.828125,
+        "y": 498.127685546875,
+        "width": 365,
+        "height": 132.34375,
+        "top": 498.127685546875,
+        "right": 1479.828125,
+        "bottom": 630.471435546875,
+        "left": 1114.828125
+      }
+    }
+  ]
+}

@@ -27,7 +27,9 @@ export const doctorProfile: DoctorProfile = {
   demoServices: [],
   demoArticles: [],
   demoTeam: [],
-  demoTestimonials: [],
+  demoTestimonials: Array.from([
+    ["Clear", "Kolkata"], ["Thoughtful", "Durgapur"], ["Comfortable", "Siliguri"], ["Timely", "Kolkata"], ["Organised", "Howrah"], ["Helpful", "Durgapur"], ["Patient-friendly", "Kolkata"], ["Smooth", "Asansol"], ["Responsive", "Siliguri"], ["Respectful", "Kolkata"], ["Attentive", "Durgapur"],
+  ], ([word, location], index) => ({ id: `demo-testimonial-${index + 1}`, author: `Demo Reviewer ${index + 1}`, location, role: "Demonstration content", rating: 5, content: `${word} explanations and courteous communication made the diagnostic appointment feel well organised.` })), 
   demoFeatures: [],
   demoTimeline: [],
   demoFAQs: [],

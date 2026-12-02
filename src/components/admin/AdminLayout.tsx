@@ -48,6 +48,7 @@ export function AdminLayout({ children, title }: AdminLayoutProps) {
     { label: "Domain News", href: "/admin/news", icon: "📰" },
     { label: "Testimonials", href: "/admin/testimonials", icon: "💬" },
     { label: "Media Assets", href: "/admin/media", icon: "📁" },
+    { label: "Appointments", href: "/admin/appointments", icon: "📅" },
   ];
 
   const handleLogout = () => {

@@ -1,0 +1,890 @@
+[
+  {
+    "n": "1536x864",
+    "m": {
+      "viewport": {
+        "innerWidth": 1536,
+        "innerHeight": 864,
+        "dpr": 1,
+        "zoom": "1"
+      },
+      "section": {
+        "x": 0,
+        "y": 0,
+        "w": 1536,
+        "h": 997.5,
+        "padding": "112px 0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "hidden",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "editor": {
+        "x": 96,
+        "y": 224,
+        "w": 720,
+        "h": 481.5,
+        "padding": "0px",
+        "margin": "112px 0px 0px 32px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "grid": {
+        "x": 96,
+        "y": 422,
+        "w": 700,
+        "h": 211.5,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "controls": {
+        "x": 96,
+        "y": 665.5,
+        "w": 720,
+        "h": 40,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "art": {
+        "x": 922.65625,
+        "y": 112,
+        "w": 549.34375,
+        "h": 773.5,
+        "padding": "16px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriStage": {
+        "x": 982.328125,
+        "y": 128,
+        "w": 430,
+        "h": 610,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriImage": {
+        "x": 982.328125,
+        "y": 128,
+        "w": 430,
+        "h": 610,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "absolute",
+        "overflow": "clip",
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      "gallery": {
+        "x": 1007.328125,
+        "y": 762,
+        "w": 380,
+        "h": 107.5,
+        "padding": "10px",
+        "margin": "24px 68.6719px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "thumbs": [
+        {
+          "x": 1018.328125,
+          "y": 773,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 1140.328125,
+          "y": 773,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 1262.328125,
+          "y": 773,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "overflow": false,
+      "scrollWidth": 1536
+    },
+    "errors": []
+  },
+  {
+    "n": "1672x941",
+    "m": {
+      "viewport": {
+        "innerWidth": 1672,
+        "innerHeight": 941,
+        "dpr": 1,
+        "zoom": "1"
+      },
+      "section": {
+        "x": 0,
+        "y": 0,
+        "w": 1672,
+        "h": 997.5,
+        "padding": "112px 0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "hidden",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "editor": {
+        "x": 164,
+        "y": 224,
+        "w": 720,
+        "h": 481.5,
+        "padding": "0px",
+        "margin": "112px 0px 0px 32px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "grid": {
+        "x": 164,
+        "y": 422,
+        "w": 700,
+        "h": 211.5,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "controls": {
+        "x": 164,
+        "y": 665.5,
+        "w": 720,
+        "h": 40,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "art": {
+        "x": 990.65625,
+        "y": 112,
+        "w": 549.34375,
+        "h": 773.5,
+        "padding": "16px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriStage": {
+        "x": 1050.328125,
+        "y": 128,
+        "w": 430,
+        "h": 610,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriImage": {
+        "x": 1050.328125,
+        "y": 128,
+        "w": 430,
+        "h": 610,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "absolute",
+        "overflow": "clip",
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      "gallery": {
+        "x": 1075.328125,
+        "y": 762,
+        "w": 380,
+        "h": 107.5,
+        "padding": "10px",
+        "margin": "24px 68.6719px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "thumbs": [
+        {
+          "x": 1086.328125,
+          "y": 773,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 1208.328125,
+          "y": 773,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 1330.328125,
+          "y": 773,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "overflow": false,
+      "scrollWidth": 1672
+    },
+    "errors": []
+  },
+  {
+    "n": "390x844",
+    "m": {
+      "viewport": {
+        "innerWidth": 390,
+        "innerHeight": 844,
+        "dpr": 1,
+        "zoom": "1"
+      },
+      "section": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 1260.5,
+        "padding": "96px 0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "hidden",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "editor": {
+        "x": 24,
+        "y": 96,
+        "w": 342,
+        "h": 466.5,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "grid": {
+        "x": 24,
+        "y": 301,
+        "w": 342,
+        "h": 189.5,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "controls": {
+        "x": 24,
+        "y": 522.5,
+        "w": 342,
+        "h": 40,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "art": {
+        "x": 24,
+        "y": 610.5,
+        "w": 342,
+        "h": 554,
+        "padding": "8px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriStage": {
+        "x": 32,
+        "y": 618.5,
+        "w": 326,
+        "h": 420,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriImage": {
+        "x": 32,
+        "y": 618.5,
+        "w": 326,
+        "h": 420,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "absolute",
+        "overflow": "clip",
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      "gallery": {
+        "x": 32,
+        "y": 1062.5,
+        "w": 326,
+        "h": 94,
+        "padding": "10px",
+        "margin": "24px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "thumbs": [
+        {
+          "x": 43,
+          "y": 1073.5,
+          "w": 96,
+          "h": 72,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 147,
+          "y": 1073.5,
+          "w": 96,
+          "h": 72,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 251,
+          "y": 1073.5,
+          "w": 96,
+          "h": 72,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "overflow": false,
+      "scrollWidth": 390
+    },
+    "errors": []
+  },
+  {
+    "n": "768x900",
+    "m": {
+      "viewport": {
+        "innerWidth": 768,
+        "innerHeight": 900,
+        "dpr": 1,
+        "zoom": "1"
+      },
+      "section": {
+        "x": 0,
+        "y": 0,
+        "w": 768,
+        "h": 1338,
+        "padding": "96px 0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "hidden",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "editor": {
+        "x": 48,
+        "y": 96,
+        "w": 672,
+        "h": 454.5,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "grid": {
+        "x": 48,
+        "y": 289,
+        "w": 672,
+        "h": 189.5,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "controls": {
+        "x": 48,
+        "y": 510.5,
+        "w": 672,
+        "h": 40,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "art": {
+        "x": 48,
+        "y": 598.5,
+        "w": 672,
+        "h": 643.5,
+        "padding": "16px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriStage": {
+        "x": 64,
+        "y": 614.5,
+        "w": 640,
+        "h": 480,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriImage": {
+        "x": 64,
+        "y": 614.5,
+        "w": 640,
+        "h": 480,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "absolute",
+        "overflow": "clip",
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      "gallery": {
+        "x": 194,
+        "y": 1118.5,
+        "w": 380,
+        "h": 107.5,
+        "padding": "10px",
+        "margin": "24px 130px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "thumbs": [
+        {
+          "x": 205,
+          "y": 1129.5,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 327,
+          "y": 1129.5,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 449,
+          "y": 1129.5,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "overflow": true,
+      "scrollWidth": 794
+    },
+    "errors": []
+  },
+  {
+    "n": "820x900",
+    "m": {
+      "viewport": {
+        "innerWidth": 820,
+        "innerHeight": 900,
+        "dpr": 1,
+        "zoom": "1"
+      },
+      "section": {
+        "x": 0,
+        "y": 0,
+        "w": 820,
+        "h": 1338,
+        "padding": "96px 0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "hidden",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "editor": {
+        "x": 48,
+        "y": 96,
+        "w": 720,
+        "h": 454.5,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "grid": {
+        "x": 48,
+        "y": 289,
+        "w": 720,
+        "h": 189.5,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "controls": {
+        "x": 48,
+        "y": 510.5,
+        "w": 720,
+        "h": 40,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "art": {
+        "x": 48,
+        "y": 598.5,
+        "w": 724,
+        "h": 643.5,
+        "padding": "16px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriStage": {
+        "x": 64,
+        "y": 614.5,
+        "w": 692,
+        "h": 480,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriImage": {
+        "x": 64,
+        "y": 614.5,
+        "w": 692,
+        "h": 480,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "absolute",
+        "overflow": "clip",
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      "gallery": {
+        "x": 220,
+        "y": 1118.5,
+        "w": 380,
+        "h": 107.5,
+        "padding": "10px",
+        "margin": "24px 156px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "thumbs": [
+        {
+          "x": 231,
+          "y": 1129.5,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 353,
+          "y": 1129.5,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 475,
+          "y": 1129.5,
+          "w": 114,
+          "h": 85.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "overflow": false,
+      "scrollWidth": 820
+    },
+    "errors": []
+  },
+  {
+    "n": "1024x900",
+    "m": {
+      "viewport": {
+        "innerWidth": 1024,
+        "innerHeight": 900,
+        "dpr": 1,
+        "zoom": "1"
+      },
+      "section": {
+        "x": 0,
+        "y": 0,
+        "w": 1024,
+        "h": 978.5,
+        "padding": "112px 0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "hidden",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "editor": {
+        "x": 96,
+        "y": 224,
+        "w": 464,
+        "h": 587.5,
+        "padding": "0px",
+        "margin": "112px 0px 0px 32px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "grid": {
+        "x": 96,
+        "y": 450,
+        "w": 464,
+        "h": 289.5,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "controls": {
+        "x": 96,
+        "y": 771.5,
+        "w": 464,
+        "h": 40,
+        "padding": "0px",
+        "margin": "32px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "art": {
+        "x": 624,
+        "y": 112,
+        "w": 336,
+        "h": 754.5,
+        "padding": "16px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriStage": {
+        "x": 577,
+        "y": 128,
+        "w": 430,
+        "h": 610,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "mriImage": {
+        "x": 577,
+        "y": 128,
+        "w": 430,
+        "h": 610,
+        "padding": "0px",
+        "margin": "0px",
+        "position": "absolute",
+        "overflow": "clip",
+        "objectFit": "contain",
+        "objectPosition": "50% 50%"
+      },
+      "gallery": {
+        "x": 640,
+        "y": 762,
+        "w": 304,
+        "h": 88.5,
+        "padding": "10px",
+        "margin": "24px 0px 0px",
+        "position": "static",
+        "overflow": "visible",
+        "objectFit": "fill",
+        "objectPosition": "50% 50%"
+      },
+      "thumbs": [
+        {
+          "x": 651,
+          "y": 773,
+          "w": 88.65625,
+          "h": 66.484375,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 747.65625,
+          "y": 773,
+          "w": 88.671875,
+          "h": 66.5,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "x": 844.328125,
+          "y": 773,
+          "w": 88.65625,
+          "h": 66.484375,
+          "padding": "0px",
+          "margin": "0px",
+          "position": "relative",
+          "overflow": "hidden",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "overflow": false,
+      "scrollWidth": 1024
+    },
+    "errors": []
+  }
+]

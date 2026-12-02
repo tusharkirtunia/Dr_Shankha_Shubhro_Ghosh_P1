@@ -1,0 +1,677 @@
+{
+  "timestamp": "2026-12-02T11:44:47.035Z",
+  "chrome": {
+    "version": "158.0.8127.89",
+    "routes": {
+      "admin-dashboard": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 485
+        }
+      },
+      "admin-profile": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 485
+        }
+      },
+      "admin-research": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 485
+        }
+      },
+      "admin-articles": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 485
+        }
+      },
+      "admin-news": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 485
+        }
+      },
+      "admin-media": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 485
+        }
+      }
+    },
+    "viewports": {
+      "home": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 4363
+        },
+        "V02": {
+          "status": 200,
+          "innerWidth": 1280,
+          "innerHeight": 800,
+          "scrollWidth": 1280,
+          "overflowX": false,
+          "textLen": 4363
+        },
+        "V03": {
+          "status": 200,
+          "innerWidth": 1024,
+          "innerHeight": 768,
+          "scrollWidth": 1024,
+          "overflowX": false,
+          "textLen": 4246
+        },
+        "V04": {
+          "status": 200,
+          "innerWidth": 768,
+          "innerHeight": 1024,
+          "scrollWidth": 794,
+          "overflowX": true,
+          "textLen": 4246
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 4072
+        },
+        "V06": {
+          "status": 200,
+          "innerWidth": 375,
+          "innerHeight": 667,
+          "scrollWidth": 375,
+          "overflowX": false,
+          "textLen": 4072
+        }
+      },
+      "appointment": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 2876
+        },
+        "V02": {
+          "status": 200,
+          "innerWidth": 1280,
+          "innerHeight": 800,
+          "scrollWidth": 1280,
+          "overflowX": false,
+          "textLen": 2876
+        },
+        "V03": {
+          "status": 200,
+          "innerWidth": 1024,
+          "innerHeight": 768,
+          "scrollWidth": 1024,
+          "overflowX": false,
+          "textLen": 2876
+        },
+        "V04": {
+          "status": 200,
+          "innerWidth": 768,
+          "innerHeight": 1024,
+          "scrollWidth": 794,
+          "overflowX": true,
+          "textLen": 2876
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 675,
+          "overflowX": true,
+          "textLen": 2816
+        },
+        "V06": {
+          "status": 200,
+          "innerWidth": 375,
+          "innerHeight": 667,
+          "scrollWidth": 675,
+          "overflowX": true,
+          "textLen": 2816
+        }
+      },
+      "admin-login": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V02": {
+          "status": 200,
+          "innerWidth": 1280,
+          "innerHeight": 800,
+          "scrollWidth": 1280,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V03": {
+          "status": 200,
+          "innerWidth": 1024,
+          "innerHeight": 768,
+          "scrollWidth": 1024,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V04": {
+          "status": 200,
+          "innerWidth": 768,
+          "innerHeight": 1024,
+          "scrollWidth": 768,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V06": {
+          "status": 200,
+          "innerWidth": 375,
+          "innerHeight": 667,
+          "scrollWidth": 375,
+          "overflowX": false,
+          "textLen": 485
+        }
+      },
+      "admin": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V02": {
+          "status": 200,
+          "innerWidth": 1280,
+          "innerHeight": 800,
+          "scrollWidth": 1280,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V03": {
+          "status": 200,
+          "innerWidth": 1024,
+          "innerHeight": 768,
+          "scrollWidth": 1024,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V04": {
+          "status": 200,
+          "innerWidth": 768,
+          "innerHeight": 1024,
+          "scrollWidth": 768,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V06": {
+          "status": 200,
+          "innerWidth": 375,
+          "innerHeight": 667,
+          "scrollWidth": 375,
+          "overflowX": false,
+          "textLen": 485
+        }
+      },
+      "admin-appointments": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V02": {
+          "status": 200,
+          "innerWidth": 1280,
+          "innerHeight": 800,
+          "scrollWidth": 1280,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V03": {
+          "status": 200,
+          "innerWidth": 1024,
+          "innerHeight": 768,
+          "scrollWidth": 1024,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V04": {
+          "status": 200,
+          "innerWidth": 768,
+          "innerHeight": 1024,
+          "scrollWidth": 768,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V06": {
+          "status": 200,
+          "innerWidth": 375,
+          "innerHeight": 667,
+          "scrollWidth": 375,
+          "overflowX": false,
+          "textLen": 485
+        }
+      },
+      "admin-testimonials": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V02": {
+          "status": 200,
+          "innerWidth": 1280,
+          "innerHeight": 800,
+          "scrollWidth": 1280,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V03": {
+          "status": 200,
+          "innerWidth": 1024,
+          "innerHeight": 768,
+          "scrollWidth": 1024,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V04": {
+          "status": 200,
+          "innerWidth": 768,
+          "innerHeight": 1024,
+          "scrollWidth": 768,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 485
+        },
+        "V06": {
+          "status": 200,
+          "innerWidth": 375,
+          "innerHeight": 667,
+          "scrollWidth": 375,
+          "overflowX": false,
+          "textLen": 485
+        }
+      }
+    },
+    "appointment": {
+      "validationTriggered": true,
+      "confirmationShown": true
+    },
+    "admin": {
+      "loginInputsReadOnly": true,
+      "invalidLoginSupported": false,
+      "loggedInUrl": "http://localhost:3000/admin/dashboard"
+    },
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [
+      {
+        "url": "http://localhost:3000/_next/image?url=%2Fimage%2Ftestimonials%2Fbrain-sagittal-transparent.png&w=828&q=75",
+        "method": "GET",
+        "failure": "net::ERR_ABORTED"
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "chrome-home-1440x900.png",
+        "route": "/",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:44:48.889Z"
+      },
+      {
+        "file": "chrome-home-390x844.png",
+        "route": "/",
+        "viewport": "390x844",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:44:52.706Z"
+      },
+      {
+        "file": "chrome-appointment-1440x900.png",
+        "route": "/appointment",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:44:54.684Z"
+      },
+      {
+        "file": "chrome-appointment-390x844.png",
+        "route": "/appointment",
+        "viewport": "390x844",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:44:58.415Z"
+      },
+      {
+        "file": "chrome-admin-login-1440x900.png",
+        "route": "/admin/login",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:00.309Z"
+      },
+      {
+        "file": "chrome-admin-login-390x844.png",
+        "route": "/admin/login",
+        "viewport": "390x844",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:03.952Z"
+      },
+      {
+        "file": "chrome-admin-1440x900.png",
+        "route": "/admin",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:05.817Z"
+      },
+      {
+        "file": "chrome-admin-390x844.png",
+        "route": "/admin",
+        "viewport": "390x844",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:09.604Z"
+      },
+      {
+        "file": "chrome-admin-appointments-1440x900.png",
+        "route": "/admin/appointments",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:11.540Z"
+      },
+      {
+        "file": "chrome-admin-appointments-390x844.png",
+        "route": "/admin/appointments",
+        "viewport": "390x844",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:15.397Z"
+      },
+      {
+        "file": "chrome-admin-testimonials-1440x900.png",
+        "route": "/admin/testimonials",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:17.307Z"
+      },
+      {
+        "file": "chrome-admin-testimonials-390x844.png",
+        "route": "/admin/testimonials",
+        "viewport": "390x844",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:21.103Z"
+      },
+      {
+        "file": "chrome-appointment-initial-1440x900.png",
+        "route": "/appointment",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:34.101Z"
+      },
+      {
+        "file": "chrome-appointment-validation.png",
+        "route": "/appointment",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:34.498Z"
+      },
+      {
+        "file": "chrome-appointment-confirmation.png",
+        "route": "/appointment",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:35.106Z"
+      },
+      {
+        "file": "chrome-appointment-after-refresh.png",
+        "route": "/appointment",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:35.747Z"
+      },
+      {
+        "file": "chrome-admin-dashboard-logged-in.png",
+        "route": "/admin/dashboard",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:37.296Z"
+      },
+      {
+        "file": "chrome-admin-appointments-logged-in.png",
+        "route": "/admin/appointments",
+        "viewport": "1440x900",
+        "browser": "Google Chrome 158.0.8127.89",
+        "time": "2026-12-02T11:45:38.284Z"
+      }
+    ]
+  },
+  "webkit": {
+    "version": "26.6",
+    "routes": {},
+    "viewports": {
+      "home": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 4361
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 4070
+        }
+      },
+      "appointment": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 2873
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 675,
+          "overflowX": true,
+          "textLen": 2813
+        }
+      },
+      "admin-login": {
+        "V01": {
+          "status": 200,
+          "innerWidth": 1440,
+          "innerHeight": 900,
+          "scrollWidth": 1440,
+          "overflowX": false,
+          "textLen": 487
+        },
+        "V05": {
+          "status": 200,
+          "innerWidth": 390,
+          "innerHeight": 844,
+          "scrollWidth": 390,
+          "overflowX": false,
+          "textLen": 487
+        }
+      }
+    },
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [
+      {
+        "url": "http://localhost:3000/_next/image?url=%2Fimage%2Fbody-image.png&w=750&q=75",
+        "method": "GET",
+        "failure": "cancelled"
+      }
+    ],
+    "screenshots": [
+      {
+        "file": "webkit-home-1440x900.png",
+        "route": "/",
+        "viewport": "1440x900",
+        "browser": "Playwright WebKit 26.6",
+        "time": "2026-12-02T11:45:41.521Z"
+      },
+      {
+        "file": "webkit-home-390x844.png",
+        "route": "/",
+        "viewport": "390x844",
+        "browser": "Playwright WebKit 26.6",
+        "time": "2026-12-02T11:45:42.613Z"
+      },
+      {
+        "file": "webkit-appointment-1440x900.png",
+        "route": "/appointment",
+        "viewport": "1440x900",
+        "browser": "Playwright WebKit 26.6",
+        "time": "2026-12-02T11:45:43.684Z"
+      },
+      {
+        "file": "webkit-appointment-390x844.png",
+        "route": "/appointment",
+        "viewport": "390x844",
+        "browser": "Playwright WebKit 26.6",
+        "time": "2026-12-02T11:45:44.662Z"
+      },
+      {
+        "file": "webkit-admin-login-1440x900.png",
+        "route": "/admin/login",
+        "viewport": "1440x900",
+        "browser": "Playwright WebKit 26.6",
+        "time": "2026-12-02T11:45:45.592Z"
+      },
+      {
+        "file": "webkit-admin-login-390x844.png",
+        "route": "/admin/login",
+        "viewport": "390x844",
+        "browser": "Playwright WebKit 26.6",
+        "time": "2026-12-02T11:45:46.502Z"
+      }
+    ]
+  }
+}

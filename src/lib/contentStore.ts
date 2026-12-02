@@ -1,4 +1,5 @@
 import { doctorProfile as initialDoctorProfile } from "@/data/doctorData";
+import { demoTestimonials } from "@/data/demoTestimonials";
 import { DoctorProfile, ResearchItem, PerspectiveItem, DomainNewsItem, TestimonialItem, MediaAsset } from "@/types/content";
 
 const STORAGE_KEY = "dr_ghosh_admin_content_v2";
@@ -31,6 +32,10 @@ export function getPublicProfile(): DoctorProfile {
 
 export function isPublished(status: string | undefined): boolean {
   return (status || "").trim().toLowerCase() === "published";
+}
+
+function normalizeTestimonial(item: TestimonialItem): TestimonialItem {
+  return { ...item, status: (item.status || "draft").trim().toLowerCase(), text: item.text || "", attribution: item.attribution || "", consentConfirmed: item.consentConfirmed === true, isDemo: item.isDemo === true };
 }
 
 export function saveStoredProfile(profile: DoctorProfile): void {
@@ -142,20 +147,43 @@ export function deleteDomainNewsItem(id: string): void {
 
 // Testimonials CRUD
 export function getTestimonialItems(): TestimonialItem[] {
-  return getStoredProfile().testimonials;
+  return getStoredProfile().testimonials.map(normalizeTestimonial).sort((a, b) => (a.displayOrder ?? 0) - (b.displayOrder ?? 0));
 }
 
-export function saveTestimonialItem(item: TestimonialItem): void {
+export function getDemoTestimonials(): TestimonialItem[] {
+  return demoTestimonials;
+}
+
+export function getPublicTestimonials(): TestimonialItem[] {
+  return getTestimonialItems().filter((item) =>
+    isPublished(item.status) &&
+    item.consentConfirmed === true &&
+    item.isDemo !== true &&
+    item.text.trim().length > 0 &&
+    item.attribution.trim().length > 0
+  );
+}
+
+export function saveTestimonialItem(item: TestimonialItem): TestimonialItem {
+  const normalizedItem = normalizeTestimonial(item);
+  if (isPublished(normalizedItem.status) && (normalizedItem.isDemo === true || normalizedItem.consentConfirmed !== true)) {
+    throw new Error(normalizedItem.isDemo ? "Demonstration testimonials cannot be published as genuine reviews." : "Explicit consent is required before publication.");
+  }
   const profile = getStoredProfile();
-  const index = profile.testimonials.findIndex((t) => t.id === item.id);
+  const index = profile.testimonials.findIndex((t) => t.id === normalizedItem.id);
   let updatedTestimonials: TestimonialItem[];
   if (index >= 0) {
     updatedTestimonials = [...profile.testimonials];
-    updatedTestimonials[index] = item;
+    updatedTestimonials[index] = normalizedItem;
   } else {
-    updatedTestimonials = [item, ...profile.testimonials];
+    updatedTestimonials = [normalizedItem, ...profile.testimonials];
   }
   saveStoredProfile({ ...profile, testimonials: updatedTestimonials });
+  const persisted = getStoredProfile().testimonials.find((record) => record.id === normalizedItem.id);
+  if (!persisted || persisted.text !== normalizedItem.text || persisted.status !== normalizedItem.status || persisted.consentConfirmed !== normalizedItem.consentConfirmed || persisted.isDemo !== normalizedItem.isDemo) {
+    throw new Error("Testimonial could not be verified after saving.");
+  }
+  return persisted;
 }
 
 export function deleteTestimonialItem(id: string): void {

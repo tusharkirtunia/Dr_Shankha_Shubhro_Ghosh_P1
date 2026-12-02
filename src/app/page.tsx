@@ -3,6 +3,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/home/Hero";
 import { AboutSection } from "@/components/home/AboutSection";
 import { ResearchSection } from "@/components/home/ResearchSection";
+import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { ContactSection } from "@/components/home/ContactSection";
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
         {/* Scroll Stage 1 — Doctor / Identity */}
         <Hero />
         <AboutSection />
+        <TestimonialsSection />
 
         {/* Scroll Stage 2 — Research + Professional Work */}
         <ResearchSection />

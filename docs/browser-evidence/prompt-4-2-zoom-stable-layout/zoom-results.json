@@ -1,0 +1,102 @@
+[
+  {
+    "zoom": "90%",
+    "innerWidth": 1600,
+    "innerHeight": 1000,
+    "scrollWidth": 1600,
+    "heroVisible": true,
+    "aboutHeadingVisible": true,
+    "overflowX": false,
+    "consoleErrors": 0
+  },
+  {
+    "zoom": "100%",
+    "innerWidth": 1440,
+    "innerHeight": 900,
+    "scrollWidth": 1440,
+    "heroVisible": true,
+    "aboutHeadingVisible": true,
+    "overflowX": false,
+    "consoleErrors": 0
+  },
+  {
+    "zoom": "110%",
+    "innerWidth": 1309,
+    "innerHeight": 818,
+    "scrollWidth": 1309,
+    "heroVisible": true,
+    "aboutHeadingVisible": true,
+    "overflowX": false,
+    "consoleErrors": 0
+  },
+  {
+    "zoom": "125%",
+    "innerWidth": 1152,
+    "innerHeight": 720,
+    "scrollWidth": 1152,
+    "heroVisible": true,
+    "aboutHeadingVisible": true,
+    "overflowX": false,
+    "consoleErrors": 0
+  },
+  {
+    "zoom": "150%",
+    "innerWidth": 960,
+    "innerHeight": 600,
+    "scrollWidth": 960,
+    "heroVisible": true,
+    "aboutHeadingVisible": true,
+    "overflowX": false,
+    "consoleErrors": 0
+  },
+  {
+    "zoom": "175%",
+    "innerWidth": 823,
+    "innerHeight": 514,
+    "scrollWidth": 823,
+    "heroVisible": true,
+    "aboutHeadingVisible": true,
+    "overflowX": false,
+    "consoleErrors": 0
+  },
+  {
+    "zoom": "200%",
+    "innerWidth": 720,
+    "innerHeight": 450,
+    "scrollWidth": 720,
+    "heroVisible": true,
+    "aboutHeadingVisible": true,
+    "overflowX": false,
+    "consoleErrors": 0
+  },
+  {
+    "zoom": "250%",
+    "innerWidth": 576,
+    "innerHeight": 360,
+    "scrollWidth": 576,
+    "heroVisible": true,
+    "aboutHeadingVisible": true,
+    "overflowX": false,
+    "consoleErrors": 0
+  },
+  {
+    "zoom": "300%",
+    "innerWidth": 480,
+    "innerHeight": 300,
+    "scrollWidth": 480,
+    "heroVisible": true,
+    "aboutHeadingVisible": true,
+    "overflowX": false,
+    "consoleErrors": 0
+  },
+  {
+    "zoom": "400%",
+    "innerWidth": 360,
+    "innerHeight": 225,
+    "scrollWidth": 360,
+    "heroVisible": true,
+    "aboutHeadingVisible": true,
+    "overflowX": false,
+    "consoleErrors": 0
+  }
+]

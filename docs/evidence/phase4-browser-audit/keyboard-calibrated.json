@@ -1,0 +1,404 @@
+{
+  "390": [
+    {
+      "tag": "A",
+      "name": "Dr. Shankhashubhra Ghosh - Home",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "name": "Open navigation menu",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research Inquiries",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "More About Me",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "View Professional Work",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research Inquiries",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Professional Inquiry",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Read Perspectives",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "name": "",
+      "id": "contact-name",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "name": "",
+      "id": "contact-email",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "name": "",
+      "id": "contact-subject",
+      "disabled": false
+    },
+    {
+      "tag": "TEXTAREA",
+      "name": "",
+      "id": "contact-message",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Identity",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Perspectives",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Testimonials",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Contact",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "BODY",
+      "name": "Dr. Shankhashubhra Ghosh\nRADIOLOGIST \u2022 K",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Dr. Shankhashubhra Ghosh - Home",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "BUTTON",
+      "name": "Open navigation menu",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research Inquiries",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "More About Me",
+      "id": "",
+      "disabled": false
+    }
+  ],
+  "768": [
+    {
+      "tag": "A",
+      "name": "Dr. Shankhashubhra Ghosh - Home",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Identity",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Perspectives",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Testimonials",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Contact",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Contact",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research Inquiries",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "More About Me",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "View Professional Work",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research Inquiries",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Professional Inquiry",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Read Perspectives",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "name": "",
+      "id": "contact-name",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "name": "",
+      "id": "contact-email",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "name": "",
+      "id": "contact-subject",
+      "disabled": false
+    },
+    {
+      "tag": "TEXTAREA",
+      "name": "",
+      "id": "contact-message",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Identity",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Perspectives",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Testimonials",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Contact",
+      "id": "",
+      "disabled": false
+    }
+  ],
+  "1440": [
+    {
+      "tag": "A",
+      "name": "Dr. Shankhashubhra Ghosh - Home",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Identity",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Perspectives",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Testimonials",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Contact",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Contact",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research Inquiries",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "More About Me",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "View Professional Work",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research Inquiries",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Professional Inquiry",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Read Perspectives",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "name": "",
+      "id": "contact-name",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "name": "",
+      "id": "contact-email",
+      "disabled": false
+    },
+    {
+      "tag": "INPUT",
+      "name": "",
+      "id": "contact-subject",
+      "disabled": false
+    },
+    {
+      "tag": "TEXTAREA",
+      "name": "",
+      "id": "contact-message",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Identity",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Research",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Perspectives",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Testimonials",
+      "id": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "name": "Contact",
+      "id": "",
+      "disabled": false
+    }
+  ]
+}

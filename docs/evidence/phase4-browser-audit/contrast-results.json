@@ -1,0 +1,408 @@
+[
+  {
+    "text": "Dr. Shankhashubhra GhoshRadiologist \u2022 Kolk",
+    "tag": "A",
+    "fg": "lab(7.78673 1.82345 -15.0537)",
+    "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+    "ratio": null
+  },
+  {
+    "text": "Identity",
+    "tag": "A",
+    "fg": "lab(26.9569 -1.47016 -15.6993)",
+    "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+    "ratio": null
+  },
+  {
+    "text": "Research",
+    "tag": "A",
+    "fg": "lab(26.9569 -1.47016 -15.6993)",
+    "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+    "ratio": null
+  },
+  {
+    "text": "Perspectives",
+    "tag": "A",
+    "fg": "lab(26.9569 -1.47016 -15.6993)",
+    "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+    "ratio": null
+  },
+  {
+    "text": "Testimonials",
+    "tag": "A",
+    "fg": "lab(26.9569 -1.47016 -15.6993)",
+    "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+    "ratio": null
+  },
+  {
+    "text": "Contact",
+    "tag": "A",
+    "fg": "lab(26.9569 -1.47016 -15.6993)",
+    "bg": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+    "ratio": null
+  },
+  {
+    "text": "Contact",
+    "tag": "A",
+    "fg": "rgb(255, 255, 255)",
+    "bg": "lab(35.5975 -26.6648 -4.34487)",
+    "ratio": null
+  },
+  {
+    "text": "Clinical Excellence in Diagnostic Radiolog",
+    "tag": "H1",
+    "fg": "lab(7.78673 1.82345 -15.0537)",
+    "bg": "rgb(251, 251, 249)",
+    "ratio": null
+  },
+  {
+    "text": "Dr. Shankhashubhra Ghosh",
+    "tag": "P",
+    "fg": "lab(16.132 -0.318035 -14.6672)",
+    "bg": "rgb(251, 251, 249)",
+    "ratio": null
+  },
+  {
+    "text": "Providing comprehensive diagnostic radiolo",
+    "tag": "P",
+    "fg": "lab(35.5623 -1.74978 -15.4316)",
+    "bg": "rgb(251, 251, 249)",
+    "ratio": null
+  },
+  {
+    "text": "Research Inquiries",
+    "tag": "A",
+    "fg": "rgb(255, 255, 255)",
+    "bg": "lab(35.5975 -26.6648 -4.34487)",
+    "ratio": null
+  },
+  {
+    "text": "More About Me",
+    "tag": "A",
+    "fg": "lab(16.132 -0.318035 -14.6672)",
+    "bg": "rgb(251, 251, 249)",
+    "ratio": null
+  },
+  {
+    "text": "Precision Diagnostics & Patient-Centered M",
+    "tag": "H2",
+    "fg": "lab(7.78673 1.82345 -15.0537)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Dr. Shankhashubhra Ghosh is a Radiologist ",
+    "tag": "P",
+    "fg": "lab(26.9569 -1.47016 -15.6993)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "View Professional Work",
+    "tag": "A",
+    "fg": "rgb(255, 255, 255)",
+    "bg": "lab(35.5975 -26.6648 -4.34487)",
+    "ratio": null
+  },
+  {
+    "text": "Research Inquiries",
+    "tag": "A",
+    "fg": "lab(16.132 -0.318035 -14.6672)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Clinical Research & Diagnostic Scope",
+    "tag": "H2",
+    "fg": "lab(7.78673 1.82345 -15.0537)",
+    "bg": "rgb(248, 250, 249)",
+    "ratio": null
+  },
+  {
+    "text": "Published research, methodological standar",
+    "tag": "P",
+    "fg": "lab(35.5623 -1.74978 -15.4316)",
+    "bg": "rgb(248, 250, 249)",
+    "ratio": null
+  },
+  {
+    "text": "No published research items currently avai",
+    "tag": "P",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Cross-Sectional Imaging & Reporting Standa",
+    "tag": "H3",
+    "fg": "rgb(255, 255, 255)",
+    "bg": "rgb(248, 250, 249)",
+    "ratio": null
+  },
+  {
+    "text": "Comprehensive CT, MRI, Ultrasound, and Dig",
+    "tag": "P",
+    "fg": "lab(84.7652 -1.94535 -7.93337)",
+    "bg": "rgb(248, 250, 249)",
+    "ratio": null
+  },
+  {
+    "text": "Professional Inquiry",
+    "tag": "A",
+    "fg": "lab(16.6371 -15.3183 -3.81732)",
+    "bg": "lab(98.3189 -4.74921 -0.111711)",
+    "ratio": null
+  },
+  {
+    "text": "Read Perspectives",
+    "tag": "A",
+    "fg": "rgb(255, 255, 255)",
+    "bg": "rgb(248, 250, 249)",
+    "ratio": null
+  },
+  {
+    "text": "Clinical Inquiries & Location",
+    "tag": "H2",
+    "fg": "lab(7.78673 1.82345 -15.0537)",
+    "bg": "rgb(251, 251, 249)",
+    "ratio": null
+  },
+  {
+    "text": "Diagnostic consultation inquiries and gene",
+    "tag": "P",
+    "fg": "lab(35.5623 -1.74978 -15.4316)",
+    "bg": "rgb(251, 251, 249)",
+    "ratio": null
+  },
+  {
+    "text": "Public location",
+    "tag": "H3",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Not currently published",
+    "tag": "P",
+    "fg": "lab(7.78673 1.82345 -15.0537)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Practice location requires confirmation.",
+    "tag": "P",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Phone inquiries",
+    "tag": "H3",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Not currently published",
+    "tag": "P",
+    "fg": "lab(7.78673 1.82345 -15.0537)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "A public telephone requires approval.",
+    "tag": "P",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Email inquiries",
+    "tag": "H3",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Not currently published",
+    "tag": "P",
+    "fg": "lab(7.78673 1.82345 -15.0537)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "A public email address requires approval.",
+    "tag": "P",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Consultation hours",
+    "tag": "H3",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Not currently published",
+    "tag": "P",
+    "fg": "lab(7.78673 1.82345 -15.0537)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Hours have not been confirmed.",
+    "tag": "P",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Send A General Inquiry",
+    "tag": "H3",
+    "fg": "lab(7.78673 1.82345 -15.0537)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Ask general questions regarding diagnostic",
+    "tag": "P",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Name *",
+    "tag": "LABEL",
+    "fg": "lab(26.9569 -1.47016 -15.6993)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Email *",
+    "tag": "LABEL",
+    "fg": "lab(26.9569 -1.47016 -15.6993)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Subject / Modality Focus",
+    "tag": "LABEL",
+    "fg": "lab(26.9569 -1.47016 -15.6993)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Message *",
+    "tag": "LABEL",
+    "fg": "lab(26.9569 -1.47016 -15.6993)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "Message delivery unavailable",
+    "tag": "BUTTON",
+    "fg": "rgb(255, 255, 255)",
+    "bg": "lab(35.5975 -26.6648 -4.34487)",
+    "ratio": null
+  },
+  {
+    "text": "Review the fields above for preparation on",
+    "tag": "P",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(255, 255, 255)",
+    "ratio": null
+  },
+  {
+    "text": "A map will be shown after a professional p",
+    "tag": "P",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "lab(98.1434 -0.369519 -1.05966)",
+    "ratio": null
+  },
+  {
+    "text": "Stay Updated with Diagnostic Radiology Ins",
+    "tag": "H3",
+    "fg": "rgb(255, 255, 255)",
+    "bg": "rgb(17, 34, 53)",
+    "ratio": null
+  },
+  {
+    "text": "Subscribe to receive clinical updates and ",
+    "tag": "P",
+    "fg": "lab(65.5349 -2.25151 -14.5072)",
+    "bg": "rgb(17, 34, 53)",
+    "ratio": null
+  },
+  {
+    "text": "Newsletter delivery is not currently avail",
+    "tag": "P",
+    "fg": "lab(84.7652 -1.94535 -7.93337)",
+    "bg": "rgb(9, 21, 34)",
+    "ratio": null
+  },
+  {
+    "text": "Radiologist with 3+ years experience in di",
+    "tag": "P",
+    "fg": "lab(65.5349 -2.25151 -14.5072)",
+    "bg": "rgb(9, 21, 34)",
+    "ratio": null
+  },
+  {
+    "text": "Identity",
+    "tag": "A",
+    "fg": "lab(84.7652 -1.94535 -7.93337)",
+    "bg": "rgb(9, 21, 34)",
+    "ratio": null
+  },
+  {
+    "text": "Research",
+    "tag": "A",
+    "fg": "lab(84.7652 -1.94535 -7.93337)",
+    "bg": "rgb(9, 21, 34)",
+    "ratio": null
+  },
+  {
+    "text": "Perspectives",
+    "tag": "A",
+    "fg": "lab(84.7652 -1.94535 -7.93337)",
+    "bg": "rgb(9, 21, 34)",
+    "ratio": null
+  },
+  {
+    "text": "Testimonials",
+    "tag": "A",
+    "fg": "lab(84.7652 -1.94535 -7.93337)",
+    "bg": "rgb(9, 21, 34)",
+    "ratio": null
+  },
+  {
+    "text": "Contact",
+    "tag": "A",
+    "fg": "lab(84.7652 -1.94535 -7.93337)",
+    "bg": "rgb(9, 21, 34)",
+    "ratio": null
+  },
+  {
+    "text": "Professional details and service informati",
+    "tag": "P",
+    "fg": "lab(65.5349 -2.25151 -14.5072)",
+    "bg": "rgb(9, 21, 34)",
+    "ratio": null
+  },
+  {
+    "text": "\u00a9 2026 Dr. Shankhashubhra Ghosh. All right",
+    "tag": "P",
+    "fg": "lab(48.0876 -2.03595 -16.5814)",
+    "bg": "rgb(9, 21, 34)",
+    "ratio": null
+  },
+  {
+    "text": "Professional details are subject to confir",
+    "tag": "P",
+    "fg": "lab(65.5349 -2.25151 -14.5072)",
+    "bg": "rgb(9, 21, 34)",
+    "ratio": null
+  }
+]

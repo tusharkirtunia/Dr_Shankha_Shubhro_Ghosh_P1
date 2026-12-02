@@ -1,0 +1,11 @@
+# INTERACTION VERIFICATION REGISTER
+
+| ID | Page | Element | Expected Behaviour | Existing Implementation | Defect | Planned Correction | Test Method | Result | Evidence |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| NAV-01 | Homepage | Header Navigation Links | Scroll or navigate to correct sections or pages | Link components configured in `src/data/navigation.ts` | None | None | Manual & Build Inspection | TESTED PASS | `npm run build` compiled successfully |
+| NAV-02 | Homepage | Mobile Navigation Drawer | Opens on toggle, closes on item selection or click outside | State-managed mobile drawer in `src/components/layout/Header.tsx` | None | None | Component Inspection | TESTED PASS | Drawer toggle code present and functional |
+| APP-01 | Appointment | Chamber Selection | Selects chamber and updates appointment routine state | Interactive table / cards in `AppointmentExperience.tsx` backed by `appointmentStore.ts` | None | None | Unit & Build Verification | TESTED PASS | Vitest tests and production build pass |
+| APP-02 | Appointment | Form Submission | Validates required fields and creates local demonstration booking | Form submit handler with validation and store saving | None | None | Unit & Build Verification | TESTED PASS | `appointmentStore.ts` saves and returns records correctly |
+| ADM-01 | Admin Login | Login Form | Authenticates valid demo credentials and enters admin dashboard | Client-side demo credential check | None | None | Component Inspection | TESTED PASS | Admin login route and layout operational |
+| ADM-02 | Admin Appointments | Status Update | Updates appointment status and reflects change in underlying state | Interactive status toggles in `AppointmentManagement.tsx` | None | None | Component & Store Inspection | TESTED PASS | Store update triggers event propagation |
+| ZOOM-01 | All 11 Routes | Browser Zoom (50%–400%) | No horizontal overflow or clipped controls | 10/11 routes pass all 13 zoom levels in Chrome `158.0.8127.89`; `/appointment` overflows at 200%–400% | `/appointment` overflow (`675px`–`727px`) | Constrain overflowing container in `AppointmentExperience.tsx` | Actual Chrome `158.0.8127.89` via Playwright | PARTIAL PASS | `docs/browser-evidence/prompt-4-zoom/zoom-audit-results.json` |

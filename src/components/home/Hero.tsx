@@ -53,12 +53,12 @@ export function Hero() {
             {/* Action Buttons */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1 w-full sm:w-auto">
               <Button
-                href="#contact"
+                href="/appointment"
                 variant="primary"
                 size="lg"
                 className="w-full sm:w-auto text-center"
               >
-                Research Inquiries
+                Book an Appointment
               </Button>
 
               <Button

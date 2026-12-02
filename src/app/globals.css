@@ -51,6 +51,73 @@
   }
 }
 
+.testimonial-art { border-radius: 0; }
+
+/* F5: layered diagnostic atmosphere; the halo moves as a broad light field while the MRI stays anchored. */
+.testimonial-halo-layer::after {
+  content: "";
+  position: absolute;
+  inset: -18%;
+  pointer-events: none;
+  background: radial-gradient(ellipse at calc(68% + var(--diagnostic-x, 0px)) calc(42% + var(--diagnostic-y, 0px)), rgba(153,246,228,.26), transparent 38%), radial-gradient(ellipse at 38% 72%, rgba(15,118,110,.12), transparent 52%);
+  transform: translate3d(calc(var(--diagnostic-x, 0px) * .35), calc(var(--diagnostic-y, 0px) + var(--halo-parallax, 0px)), 0) scale(1.08);
+  transition: none;
+  will-change: transform, background;
+}
+
+/* F4.3: continuous scroll-linked interpolation (the section owns the timeline). */
+#testimonials [data-scroll-entrance] {
+  opacity: var(--scroll-entrance-progress, 1);
+  transform: translate3d(0, calc((1 - var(--scroll-entrance-progress, 1)) * 30px), 0);
+  transition: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  #testimonials [data-scroll-entrance] { opacity: 1 !important; transform: none !important; }
+}
+
+/* F4.1: Dedicated layered parallax and vertical entrance system */
+.testimonial-halo-layer {
+  transform: translate3d(0, var(--halo-parallax, 0px), 0);
+  will-change: transform;
+}
+
+.testimonial-artwork-layer {
+  transform: translate3d(0, var(--art-parallax, 0px), 0);
+  will-change: transform;
+}
+
+.testimonial-mri-layer {
+  transform: translate3d(0, var(--mri-parallax, 0px), 0) scale(var(--mri-scale, 1));
+  will-change: transform;
+}
+
+.testimonial-gallery-layer {
+  transform: translate3d(0, var(--gallery-parallax, 0px), 0);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-halo-layer,
+  .testimonial-artwork-layer,
+  .testimonial-mri-layer,
+  .testimonial-gallery-layer {
+    transform: none !important;
+    will-change: auto;
+  }
+}
+.testimonial-curve { position: absolute; inset-block: -15%; pointer-events: none; transform: rotate(-5deg); }
+.testimonial-curve-a { left: -34%; width: 74%; border-radius: 50% 62% 55% 45% / 38% 45% 58% 62%; background: #bfeee3; }
+.testimonial-curve-b { left: -22%; width: 62%; border-radius: 50% 62% 55% 45% / 38% 45% 58% 62%; background: #0f766e; }
+.testimonial-curve-b::after { content: ""; position: absolute; inset: 0; left: 27%; border-radius: 50% 62% 55% 45% / 38% 45% 58% 62%; background: #042f2e; }
+.testimonial-card::before { content: ""; position: absolute; z-index: -1; inset: -12px; border-radius: 24px; background: radial-gradient(ellipse, rgba(15,118,110,.28), rgba(191,238,227,.12) 48%, transparent 72%); filter: blur(12px); opacity: 0; transition: opacity .35s ease; }
+.testimonial-card:hover::before, .testimonial-card:focus-visible::before { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .testimonial-card::before { transition: none; } }
+
+@keyframes testimonialWave {
+  from { opacity: 0; transform: translateX(18px) translateY(14px) scale(.98); }
+  to { opacity: 1; transform: translateX(0) translateY(0) scale(1); }
+}
+
 /* Subtle animation utility classes */
 @keyframes fadeIn {
   from {

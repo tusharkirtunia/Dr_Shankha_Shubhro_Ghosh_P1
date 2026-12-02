@@ -67,8 +67,15 @@ export interface TestimonialItem {
   id: string;
   text: string;
   attribution: string;
+  name?: string;
   image?: string;
   status: string;
+  rating?: number;
+  location?: string;
+  displayOrder?: number;
+  consentConfirmed?: boolean;
+  source?: "manual" | "google" | "other";
+  isDemo?: boolean;
 }
 
 export interface DemoService {

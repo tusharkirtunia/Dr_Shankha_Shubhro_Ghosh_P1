@@ -15,12 +15,12 @@ All clinical services, timeline milestones, team members, testimonials, articles
 ---
 
 ## Key Features & Architecture
-- **Global Shell**: Sticky glassmorphism header with active section tracking (`IntersectionObserver`), accessible mobile drawer, and deep navy footer with demo newsletter subscription.
-- **Hero & Visual Composition**: 12-column split layout with specialty pill, heading with italic serif accent, floating inquiry cards, and vector illustration.
-- **Core Clinical Sections**: About Section with metadata grid, 6 diagnostic radiology modalities (CT, MRI, Ultrasound, X-Ray, Second Opinion, Image-Guided Planning), and practice philosophy features.
-- **Secondary Content Sections**: Experience timeline, expert associate team, patient voices testimonials, patient education articles, and fully accessible interactive FAQ accordion.
-- **Interactive Forms**: Appointment booking and general contact forms featuring client-side validation, inline error messaging, simulated loading states, success notices, and explicit demo disclaimers.
-- **Accessibility & Responsiveness**: Tested across 360px, 390px, 430px, 768px, 1024px, 1280px, and 1440px viewports with zero horizontal overflow, visible focus rings (`focus-visible:ring-2`), and `prefers-reduced-motion` compliance.
+- **Global Shell**: Sticky header with active section tracking (`IntersectionObserver`), accessible mobile drawer, and a restrained footer with truthful unavailable-contact/newsletter messaging.
+- **Public Content**: Canonical profile data is kept separate from browser-local administrator edits. Empty collections remain empty, and only explicitly published research is eligible for public display.
+- **Content Integrity**: Incomplete DOI values, missing publication URLs, unapproved contact details, and unresolved professional claims are not presented as verified public facts.
+- **Admin Prototype**: Existing administration routes use browser-local storage and a client-side demo session. They are not a production CMS, shared publishing system, or production authentication boundary.
+- **Accessibility Foundations**: Semantic headings, associated form labels, visible focus rings, mobile navigation controls, and `prefers-reduced-motion` handling are implemented. A complete WCAG audit has not been performed.
+- **Contact Behavior**: Contact and newsletter delivery are unavailable because no delivery service is configured; the UI does not report false success.
 
 ---
 
@@ -42,10 +42,19 @@ All clinical services, timeline milestones, team members, testimonials, articles
    npm run build
    ```
 
-4. **Linting & Typecheck**:
+4. **Linting**:
    ```bash
    npm run lint
    ```
+
+5. **Tests**:
+   ```bash
+   npm run test
+   ```
+
+### Operational limitations
+
+This repository is suitable for controlled preview evaluation. It does not include server-side publishing, shared persistence, production authentication, contact delivery, newsletter delivery, analytics, or a confirmed production domain. Administrator changes remain local to the current browser and do not update the canonical public profile.
 
 ---
 
